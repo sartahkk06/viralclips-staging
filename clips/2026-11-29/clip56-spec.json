@@ -1,0 +1,114 @@
+{
+ "palette": "purple",
+ "scenes": [
+  {
+   "hi": "तारे टिमटिमाते क्यों हैं? असली वजह, हमारी हवा है!",
+   "cap": "Taare *timtimaate* kyun hain? Asli wajah: *hamari hawa*!",
+   "head": "TAARE KYUN",
+   "sub": "TIMTIMAATE HAIN?",
+   "v": {
+    "type": "icon",
+    "name": "star",
+    "text": "TWINKLE TWINKLE"
+   }
+  },
+  {
+   "hi": "तारे की रोशनी, बहुत दूर से, सीधी चलती है।",
+   "cap": "Taare ki *roshni* door se *seedhi* chalti hai.",
+   "head": "ROSHNI KA SAFAR",
+   "v": {
+    "type": "icon",
+    "name": "bulb",
+    "text": "SEEDHI ROSHNI"
+   }
+  },
+  {
+   "hi": "पर धरती की हवा में, गरम और ठंडी परतें हिलती रहती हैं।",
+   "cap": "Par dharti ki hawa mein *garam aur thandi* parten *hilti* rehti hain.",
+   "head": "HAWA HILTI HAI",
+   "v": {
+    "type": "list",
+    "items": [
+     "GARAM HAWA",
+     "THANDI HAWA",
+     "PARTEN HILTI RAHEIN"
+    ],
+    "icons": [
+     "star",
+     "water",
+     "warning"
+    ]
+   }
+  },
+  {
+   "hi": "ये हवा, रोशनी को थोड़ा मोड़ देती है। कभी रोशनी आँख तक आती है, कभी हट जाती है।",
+   "cap": "Hawa roshni ko *thoda modti* hai: kabhi aankh tak *aati*, kabhi *hat jaati*.",
+   "head": "DIKHA... GAAYAB... DIKHA",
+   "v": {
+    "type": "list",
+    "items": [
+     "ROSHNI AANKH MEIN = DIKHA",
+     "ROSHNI HATI = GAAYAB",
+     "BAAR BAAR = TIMTIM"
+    ],
+    "icons": [
+     "check",
+     "cross",
+     "star"
+    ]
+   }
+  },
+  {
+   "hi": "क्षितिज के पास वाले तारे, ज़्यादा टिमटिमाते हैं। बीच में हवा ज़्यादा है।",
+   "cap": "*Horizon* ke paas wale taare *zyada* timtimaate hain: beech mein *hawa zyada*.",
+   "head": "NEECHE WALE TAARE",
+   "sub": "ZYADA TIMTIM",
+   "v": {
+    "type": "icon",
+    "name": "warning",
+    "text": "ZYADA HAWA = ZYADA TIMTIM"
+   }
+  },
+  {
+   "hi": "और ग्रह? वो बिंदु जैसे नहीं, थोड़े बड़े हैं, इसलिए टिमटिमाते नहीं।",
+   "cap": "Aur *grah*? Point jaise nahi, thode *bade* hain, isliye *nahi* timtimaate.",
+   "head": "TAARA VS GRAH",
+   "v": {
+    "type": "list",
+    "items": [
+     "TAARA = CHHOTA POINT",
+     "TAARA = TIMTIM",
+     "GRAH = THODA BADA",
+     "GRAH = SHAANT ROSHNI"
+    ],
+    "icons": [
+     "star",
+     "star",
+     "check",
+     "check"
+    ]
+   }
+  },
+  {
+   "hi": "अंतरिक्ष यात्रियों ने, वहाँ तारे टिमटिमाते नहीं देखे। वहाँ हवा ही नहीं!",
+   "cap": "*Space* mein astronauts ko taare *timtimaate nahi* dikhe. *Hawa hi nahi*!",
+   "head": "SPACE MEIN?",
+   "sub": "NO TIMTIM",
+   "v": {
+    "type": "icon",
+    "name": "check",
+    "text": "HAWA NAHI = TIMTIM NAHI"
+   }
+  },
+  {
+   "hi": "आज रात, टिमटिमाता तारा और शांत ग्रह ढूँढो। फॉलो करो!",
+   "cap": "Aaj raat taara aur *shaant grah* dhoondho! *Follow* karo!",
+   "v": {
+    "type": "host",
+    "wave": true,
+    "shirt": "purple",
+    "say": "AAJ RAAT DEKHO!"
+   }
+  }
+ ]
+}

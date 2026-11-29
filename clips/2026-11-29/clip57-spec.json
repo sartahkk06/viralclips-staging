@@ -1,0 +1,104 @@
+{
+ "palette": "green",
+ "scenes": [
+  {
+   "hi": "फ़ोन में स्टोरेज फुल? ये चार तरीके, एंड्रॉयड हेल्प से!",
+   "cap": "Phone mein *storage full*? Ye *4 tarike*, Android Help se!",
+   "head": "STORAGE FULL?",
+   "v": {
+    "type": "icon",
+    "name": "phone",
+    "text": "4 TARIKE"
+   }
+  },
+  {
+   "hi": "पहले देखो, जगह किसने खाई। सेटिंग्स खोलो, स्टोरेज पर टैप करो।",
+   "cap": "Pehle dekho jagah *kisne khaayi*: *Settings > Storage*.",
+   "head": "1. CHECK KARO",
+   "sub": "SETTINGS > STORAGE",
+   "v": {
+    "type": "icon",
+    "name": "check",
+    "text": "PHOTOS? APPS? VIDEOS?"
+   }
+  },
+  {
+   "hi": "दूसरा, फ्री अप स्पेस दबाओ, पुरानी फ़ाइलें और कम इस्तेमाल वाले ऐप्स हटाओ।",
+   "cap": "Do: *Free up space* dabao, purani files aur *kam use wale apps* hatao.",
+   "head": "2. FREE UP SPACE",
+   "v": {
+    "type": "list",
+    "items": [
+     "SETTINGS > STORAGE",
+     "FREE UP SPACE",
+     "SELECT FILES",
+     "MOVE TO TRASH"
+    ],
+    "icons": [
+     "phone",
+     "check",
+     "check",
+     "check"
+    ]
+   }
+  },
+  {
+   "hi": "तीसरा, फ़ोटो गूगल फ़ोटोज़ में बैकअप हैं, तो फ़ोन वाली कॉपी हटाओ।",
+   "cap": "Teen: photos *Google Photos* mein backup? *Phone wali copy* hatao.",
+   "head": "3. BACKUP PHOTOS",
+   "v": {
+    "type": "icon",
+    "name": "lock",
+    "text": "BACKUP HAI? TOH HATAO"
+   }
+  },
+  {
+   "hi": "चौथा, ऐप की कैश साफ़ करो। ये टेम्परेरी डेटा है।",
+   "cap": "Chaar: app ka *cache clear* karo. Ye *temporary data* hai.",
+   "head": "4. CLEAR CACHE",
+   "v": {
+    "type": "icon",
+    "name": "battery",
+    "text": "CACHE = TEMPORARY"
+   }
+  },
+  {
+   "hi": "पर ध्यान दो! क्लियर स्टोरेज, ऐप का सारा डेटा हमेशा के लिए मिटाता है।",
+   "cap": "Par dhyaan do! *Clear storage* app ka *saara data* hamesha ke liye mitaata hai.",
+   "head": "SAVDHAAN",
+   "v": {
+    "type": "list",
+    "items": [
+     "CLEAR CACHE = TEMPORARY",
+     "CLEAR STORAGE = SAARA DATA",
+     "PEHLE APP MEIN DELETE KARO"
+    ],
+    "icons": [
+     "check",
+     "warning",
+     "lock"
+    ]
+   }
+  },
+  {
+   "hi": "हटाया हुआ ऐप, फिर डाउनलोड कर सकते हो। पैसे वाला ऐप, दोबारा खरीदना नहीं पड़ता।",
+   "cap": "Hataya app *phir download* karo. Paid app *dobara kharidna nahi* padta.",
+   "head": "BONUS",
+   "v": {
+    "type": "icon",
+    "name": "coin",
+    "text": "PAID APP? FREE RE-DOWNLOAD"
+   }
+  },
+  {
+   "hi": "किसका फ़ोन हमेशा फुल रहता है? उसे भेजो!",
+   "cap": "Kiska phone *hamesha full*? Usse *bhejo*!",
+   "v": {
+    "type": "host",
+    "wave": true,
+    "shirt": "green",
+    "say": "USSE BHEJO!"
+   }
+  }
+ ]
+}

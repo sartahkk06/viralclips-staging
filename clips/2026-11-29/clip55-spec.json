@@ -1,0 +1,10 @@
+{"palette": "blue", "scenes": [
+{"hi": "ये पहेली, ज़्यादातर लोग जल्दी में गलत बोलते हैं!", "cap": "Ye *paheli*... jaldi mein log *galat* bol dete hain!", "v": {"type": "host", "badge": "PAHELI", "wave": true, "shirt": "blue"}},
+{"hi": "राजू की माँ के चार बच्चे हैं।", "cap": "*Raju ki maa* ke *4 bachche* hain.", "head": "4 BACHCHE", "v": {"type": "chars", "people": [{"role": "woman", "shirt": "pink", "label": "MAA", "face": "smile"}, {"role": "kid", "shirt": "orange", "label": "?"}]}},
+{"hi": "पहले का नाम सोमवार, दूसरे का मंगलवार, तीसरे का बुधवार।", "cap": "Pehla *Somvaar*, doosra *Mangalvaar*, teesra *Budhvaar*.", "head": "NAAM", "v": {"type": "list", "items": ["1. SOMVAAR", "2. MANGALVAAR", "3. BUDHVAAR", "4. ???"], "icons": ["check", "check", "check", "question"]}},
+{"hi": "तो बताओ, चौथे बच्चे का नाम क्या है?", "cap": "Toh batao... *chauthe bachche* ka naam kya hai?", "head": "CHAUTHA KAUN?", "v": {"type": "options", "items": ["A) GURUVAAR", "B) RAJU", "C) RAVIVAAR"]}},
+{"hi": "पाँच सेकंड, सवाल ध्यान से पढ़ो!", "cap": "*5 second*... sawaal *dhyaan se* padho!", "sil": 4.0, "v": {"type": "timer", "secs": 5}},
+{"hi": "जवाब है, राजू! सवाल में ही लिखा था, राजू की माँ।", "cap": "Jawab: *RAJU*! Sawaal mein hi tha: \"*Raju ki maa*\".", "head": "JAWAB: RAJU", "v": {"type": "options", "items": ["A) GURUVAAR", "B) RAJU", "C) RAVIVAAR"], "answer": 1, "reveal": true}},
+{"hi": "दिमाग ने पैटर्न देखा, और गुरुवार बोल दिया। ऐसा ही होता है ना?", "cap": "Dimaag ne *pattern* dekha aur *Guruvaar* bol diya, hai na?", "head": "PATTERN KA JAAL", "v": {"type": "icon", "name": "brain", "text": "PATTERN NAHI, SAWAAL PADHO"}},
+{"hi": "आपने पहली बार में क्या बोला? सच बताना, कमेंट में!", "cap": "Pehli baar mein *kya bola*? Sach batao, *comment* mein!", "v": {"type": "host", "face": "laugh", "wave": true, "shirt": "blue", "say": "SACH BATAO!"}}
+]}

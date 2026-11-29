@@ -1,0 +1,10 @@
+{"palette": "mix", "scenes": [
+{"hi": "एक कमरा, और ढेर सारी बिल्लियाँ! गिनती कर पाओगे?", "cap": "Ek kamra, aur *dher saari billiyan*! Gin paoge?", "v": {"type": "host", "badge": "PUZZLE", "wave": true, "shirt": "red"}},
+{"hi": "एक चौकोर कमरे के चार कोने हैं। हर कोने में, एक बिल्ली बैठी है।", "cap": "Chaukor kamre ke *4 kone*. Har kone mein *1 billi*.", "head": "4 KONE", "sub": "HAR KONE MEIN 1", "v": {"type": "icon", "name": "question", "text": "4 KONE, 4 BILLI?"}},
+{"hi": "हर बिल्ली के सामने, तीन बिल्लियाँ हैं।", "cap": "Har billi ke *saamne 3 billiyan* hain.", "head": "HAR BILLI KE", "sub": "SAAMNE 3", "v": {"type": "number", "value": 3, "suffix": " BILLI"}},
+{"hi": "तो कमरे में, कुल कितनी बिल्लियाँ हैं?", "cap": "Toh kamre mein *kul kitni* billiyan?", "head": "KUL KITNI?", "v": {"type": "options", "items": ["A) 4", "B) 12", "C) 16"]}},
+{"hi": "पाँच सेकंड, गिनो!", "cap": "*5 second*... gino!", "sil": 4.0, "v": {"type": "timer", "secs": 5}},
+{"hi": "जवाब है, चार! हर बिल्ली को, बाकी तीन ही दिखती हैं।", "cap": "Jawab: *4*! Har billi ko *baaki teen* hi dikhti hain.", "head": "JAWAB: 4", "v": {"type": "options", "items": ["A) 4", "B) 12", "C) 16"], "answer": 0, "reveal": true}},
+{"hi": "चार बिल्ली, हर एक के सामने तीन। कोई नई बिल्ली नहीं आई!", "cap": "4 billi, har ek ke saamne *3*. *Koi nayi billi* nahi aayi!", "head": "4 X 3 NAHI", "sub": "BAS 4", "v": {"type": "icon", "name": "check", "text": "SIRF 4 BILLIYAN"}},
+{"hi": "आपने बारह बोला, या चार? कमेंट करो, और दोस्तों से पूछो!", "cap": "Aapne *12* bola ya *4*? *Comment* karo, doston se poochho!", "v": {"type": "host", "face": "laugh", "wave": true, "shirt": "red", "say": "12 YA 4?"}}
+]}
