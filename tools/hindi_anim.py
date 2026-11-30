@@ -4,9 +4,10 @@ Usage: python3 hindi_anim.py <out_dir> <spec.json>
 
 spec.json:
 {
+  "lang": "en" | "hi",            # voice language; default "en" (English-only from 30 Nov 2026)
   "palette": "blue" | "orange" | "green" | "purple" | "mix",   # sunburst colours; "mix" alternates per scene (default)
   "scenes": [
-    {"hi": "Devanagari voice line (spoken)", "cap": "Hinglish caption, *word* = yellow highlight",
+    {"hi": "voice line (spoken): English text when lang=en (default), Devanagari when lang=hi", "cap": "caption, *word* = yellow highlight",
      "sil": 0,                      # optional extra silent seconds after the line (e.g. 4 for a countdown)
      "head": "BIG TOP TEXT",        # optional headline (Latin letters/digits only)
      "sub": "SECOND LINE",          # optional
@@ -46,8 +47,16 @@ def F(s, m=False):
     return ImageFont.truetype(FM if m else FB, int(s))
 
 
+LANG = SPEC.get("lang", "en")  # "en" (default from 30 Nov 2026, per Sarthak) or "hi"
+EN_VOICE = "/home/claude/work/voices/en_US-joe-medium.onnx"  # Piper, CC0 dataset (see tools/setup.sh)
+
+
 def tts(text, path):
-    subprocess.run(["python3", SAY, "male", text, os.path.abspath(path), "1.05"], check=True, capture_output=True)
+    if LANG == "en":
+        subprocess.run(["python3", "-m", "piper", "-m", EN_VOICE, "-f", os.path.abspath(path), "--length-scale", "0.9"],
+                       input=text.encode(), check=True, capture_output=True)
+    else:
+        subprocess.run(["python3", SAY, "male", text, os.path.abspath(path), "1.05"], check=True, capture_output=True)
     return float(subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", path],
                                 capture_output=True, text=True).stdout)
 

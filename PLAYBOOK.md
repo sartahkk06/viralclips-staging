@@ -23,6 +23,13 @@ Instagram is ON from 30 Nov 2026 (Hindi animated clips only, see "Instagram Reel
   - Google Drive (account sarthaksmtrials@gmail.com): ViralClips folder id 1nsaLwkIgVkYc9QCCRZ82s_tjzUO-oKk2. Create the day folder with google_drive_create_folder (title YYYY-MM-DD, folder = ViralClips id). Upload with google_drive_upload_file (file = raw URL, folder = day folder id, new_name WITHOUT extension, because Zapier appends it). Then fix the name with google_drive_update_file_or_folder_metadata if it doubled.
 - Log: log.csv in this repo (one row per clip). Columns: date,clip_id,trend,idea,assets_and_licenses,copyright_check,yt_id,yt_link,status,views_24h,likes_24h,views_7d,likes_7d,notes. Upload a copy to the day's Drive folder after each run.
 
+## LANGUAGE: ENGLISH ONLY (from 30 Nov 2026, per Sarthak) — overrides the Hindi rules below
+- Every new clip is an ENGLISH animated Short made with tools/hindi_anim.py and "lang": "en" in the spec (English voice: Piper en_US-joe-medium, CC0). Same cartoon style, same topic mix (puzzles/riddles, original jokes, informative/educational, tips & tricks, explaining everyday situations).
+- "hi" fields hold the spoken English line; captions ("cap") in plain English with *highlights*; on-screen text in English.
+- Titles, descriptions, Instagram captions and hashtags in English. Keep India-relevant topics welcome (UPI, trains, cricket), explained in simple English.
+- Description credit line: "Animation: original. Voiceover: AI-generated." (no SYSPIN credit needed for English clips).
+- Do not make any new Hindi-voice clips. Hindi clips already uploaded still post normally.
+
 ## Content mix (from 26 Nov 2026, per Sarthak): HINDI ANIMATED ONLY
 Every new clip is an original flat-2D cartoon with Hindi voiceover, made with tools/hindi_anim.py (spec format documented at the top of that file; examples: clips/2026-11-26/clip38..41-spec.json). No more English-voice clips.
 Topics (rotate, vary every day):
