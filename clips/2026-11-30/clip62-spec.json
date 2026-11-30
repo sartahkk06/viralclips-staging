@@ -1,0 +1,10 @@
+{"palette": "mix", "scenes": [
+{"hi": "समुद्र का पानी, इतना खारा क्यों होता है?", "cap": "Samudra ka paani itna *khaara* kyun hota hai?", "v": {"type": "host", "badge": "KYUN?", "face": "o", "wave": true, "shirt": "blue"}},
+{"hi": "शुरुआत होती है बारिश से। बारिश का पानी, थोड़ा सा एसिडिक होता है।", "cap": "Shuruaat *baarish* se. Baarish ka paani thoda *acidic* hota hai.", "head": "BAARISH", "v": {"type": "icon", "name": "water", "text": "THODA ACIDIC"}},
+{"hi": "ये ज़मीन की चट्टानों को, धीरे धीरे घिसता है। और घुले हुए नमक, नदियों के रास्ते, समुद्र तक पहुँचते हैं।", "cap": "Ye *chattanon* ko ghista hai, namak *nadiyon* ke raaste samudra tak.", "head": "SAFAR", "v": {"type": "list", "items": ["BAARISH", "CHATTANEIN GHISTI", "NADIYAN", "SAMUDRA"], "icons": ["water", "check", "check", "check"]}},
+{"hi": "समुद्र की तली की दरारों से, और पानी के नीचे ज्वालामुखियों से भी, खनिज आते हैं।", "cap": "*Tali ki daraaron* aur *jwalamukhiyon* se bhi minerals aate hain.", "head": "SAMUDRA KE NEECHE", "v": {"type": "icon", "name": "bulb", "text": "DARAAREIN + JWALAMUKHI"}},
+{"hi": "घुले हुए नमक में, करीब पचासी प्रतिशत, सोडियम और क्लोराइड हैं। यही दोनों, खाने के नमक में भी होते हैं।", "cap": "Karib *85%*: *sodium aur chloride*. Yahi khaane ke namak mein bhi!", "head": "SODIUM + CHLORIDE", "v": {"type": "number", "value": 85, "suffix": "%"}},
+{"hi": "समुद्र के पानी के वज़न का, करीब साढ़े तीन प्रतिशत, नमक है।", "cap": "Paani ke *wazan* ka karib *3.5%* namak hai.", "head": "3.5% NAMAK", "v": {"type": "icon", "name": "water", "text": "1 KG MEIN ~35 GRAM"}},
+{"hi": "एक अंदाज़े के मुताबिक, सारा नमक ज़मीन पर फैलाओ, तो एक सौ छियासठ मीटर मोटी परत बनेगी!", "cap": "Ek andaaza: saara namak zameen par, *166 meter* moti parat!", "head": "USGS KA ANDAAZA", "v": {"type": "number", "value": 166, "suffix": " METER"}},
+{"hi": "अगला कौन सा क्यों जानना है? कमेंट में लिखो, और फॉलो करो!", "cap": "Agla kaunsa *kyun* jaanna hai? *Comment* karo, follow karo!", "v": {"type": "host", "face": "laugh", "wave": true, "shirt": "blue", "say": "AGLA KYUN?"}}
+]}

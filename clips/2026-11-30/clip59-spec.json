@@ -1,0 +1,10 @@
+{"palette": "purple", "scenes": [
+{"hi": "आज का जोक, मोबाइल वाली दुकान से!", "cap": "Aaj ka *joke*... mobile ki *dukaan* se!", "v": {"type": "host", "badge": "JOKE", "face": "laugh", "wave": true, "shirt": "purple"}},
+{"hi": "गोलू गुस्से में, अपना फ़ोन लेकर दुकान पहुँचा।", "cap": "Golu *gusse* mein, phone lekar *dukaan* pahuncha.", "v": {"type": "chars", "people": [{"role": "man", "shirt": "green", "label": "GOLU", "face": "angry"}, {"role": "elder", "shirt": "teal", "label": "DUKAANDAAR"}]}},
+{"hi": "भैया, इसकी बैटरी शाम तक भी नहीं चलती! नई डाल दो।", "cap": "\"Bhaiya, iski *battery* shaam tak bhi nahi chalti!\"", "v": {"type": "chars", "people": [{"role": "man", "shirt": "green", "label": "GOLU", "face": "angry", "say": "NAYI BATTERY DO!"}, {"role": "elder", "shirt": "teal", "label": "DUKAANDAAR"}]}},
+{"hi": "दुकान वाले ने सेटिंग खोली, और स्क्रीन टाइम देखा।", "cap": "Dukaan wale ne *setting* kholi... *screen time* dekha.", "head": "SCREEN TIME", "v": {"type": "icon", "name": "phone", "text": "SETTINGS > SCREEN TIME"}},
+{"hi": "सोलह घंटे! रोज़!", "cap": "*16 ghante*! Roz!", "head": "ROZ KA SCREEN TIME", "v": {"type": "number", "value": 16, "suffix": " GHANTE"}},
+{"hi": "तो? बैटरी तो फिर भी जल्दी खत्म होती है ना!", "cap": "\"Toh? Battery toh *jaldi khatam* hoti hai na!\"", "v": {"type": "chars", "people": [{"role": "man", "shirt": "green", "label": "GOLU", "face": "o", "say": "TOH?"}, {"role": "elder", "shirt": "teal", "label": "DUKAANDAAR", "face": "o"}]}},
+{"hi": "भैया, बैटरी खराब नहीं है। वो तो रोज़, ओवरटाइम कर रही है!", "cap": "\"Battery *kharaab nahi*... roz *overtime* kar rahi hai!\"", "v": {"type": "chars", "people": [{"role": "man", "shirt": "green", "label": "GOLU", "face": "sad"}, {"role": "elder", "shirt": "teal", "label": "DUKAANDAAR", "face": "laugh", "say": "OVERTIME!"}]}},
+{"hi": "आपका स्क्रीन टाइम कितना है? सच बताना, कमेंट में!", "cap": "Aapka *screen time* kitna hai? Sach batao, *comment* mein!", "v": {"type": "host", "face": "laugh", "wave": true, "shirt": "purple", "say": "KITNA HAI?"}}
+]}
