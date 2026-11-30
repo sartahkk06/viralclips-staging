@@ -45,9 +45,9 @@ Try Zapier upload_video first. If Zapier says "throttled", use the Windsor.ai co
 
 ## Instagram Reels (from 30 Nov 2026, per Sarthak)
 - Account: @kangaroo.8132132 via the Windsor.ai connector: connector "instagram", account "17841448020682005", action "create_video_post" (posts as a Reel). Params: video_url = commit-pinned raw GitHub URL of the clip mp4, caption, share_to_feed true.
-- Only Hindi animated clips (clip38 onward) go to Instagram. Never post English/horror clips there.
-- In each posting run: after publishing a clip on YouTube, post the SAME clip as a Reel. If no YouTube clip was published in that run, post the oldest Hindi clip that is already public on YouTube but not yet on Instagram (backlog). Max 1 Reel per run, max 5 Reels per IST day.
-- Caption: the Hinglish hook/title (no "#Shorts"), one line call to action (comment / tag a friend / follow), then "Original animation. Hindi voice: AI-generated (SYSPIN TTS, SPIRE Lab, IISc Bengaluru, CC BY 4.0).", sources if the clip states facts, then 6-10 hashtags (#hindireels #reels plus topic tags). Max 2200 characters.
+- Per Sarthak (30 Nov): everything that is public on YouTube also goes to Instagram. On 30 Nov all 44 public YouTube clips were backfilled (44 Reels in one day). Instagram allows about 50 API posts per rolling 24 hours: never exceed it.
+- In each posting run: after publishing a clip on YouTube, post the SAME clip as a Reel. If no YouTube clip was published in that run, post the oldest clip that is public on YouTube but not yet on Instagram (backlog). Max 1 Reel per run, max 5 Reels per IST day.
+- Caption: the hook/title (Hinglish for Hindi clips) (no "#Shorts"), one line call to action (comment / tag a friend / follow), then the credit line ("Original animation. Hindi voice: AI-generated (SYSPIN TTS, SPIRE Lab, IISc Bengaluru, CC BY 4.0)." for Hindi clips; "Original fiction, not a true story." for stories; "Voiceover: AI-generated. Visuals: original." for English clips), sources if the clip states facts, then 6-10 hashtags (#hindireels #reels plus topic tags). Max 2200 characters.
 - Record it in log.csv notes as "ig:<media_id>". A clip with "ig:" in its notes is already on Instagram: never post it twice.
 - Never delete or edit Sarthak's existing Instagram posts. If Instagram returns an error about limits, spam, or account restrictions, stop posting to Instagram and tell Sarthak.
 
