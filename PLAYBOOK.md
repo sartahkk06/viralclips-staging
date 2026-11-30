@@ -1,7 +1,7 @@
 # ViralClips playbook (YouTube Shorts only, for now)
 
 Owner: Sarthak Nandvikar. Channel: "Sarthak Nandvikar" (@sarthaknandvikar1968, id UCKJ4b986A3TRxBV5Hsdczkg).
-Instagram is OFF until Sarthak says to add it.
+Instagram is ON from 30 Nov 2026 (Hindi animated clips only, see "Instagram Reels").
 
 ## Daily rhythm (IST)
 - 09:23 PRODUCTION run: research trends → ideas → copyright check → make up to 10 clips (only ones that pass every check; never pad with weak or repetitive clips) → upload each to YouTube as UNLISTED (auto-approved) → save to Drive + this repo → log (with a best-first rank) → message Sarthak the links.
@@ -42,6 +42,14 @@ Kids/baby content stays on hold (made-for-kids rules).
 
 ## Uploading
 Try Zapier upload_video first. If Zapier says "throttled", use the Windsor.ai connector instead: connector "youtube", account "104863" (same channel, UCKJ4b986A3TRxBV5Hsdczkg), action "upload_video" with video_url = commit-pinned raw URL, title, description, tags, category_id, privacy_status, made_for_kids false. If Windsor says the connection is read-only, mark the clip upload-pending and tell Sarthak to reconnect at https://onboard.windsor.ai/app/youtube with every permission.
+
+## Instagram Reels (from 30 Nov 2026, per Sarthak)
+- Account: @kangaroo.8132132 via the Windsor.ai connector: connector "instagram", account "17841448020682005", action "create_video_post" (posts as a Reel). Params: video_url = commit-pinned raw GitHub URL of the clip mp4, caption, share_to_feed true.
+- Only Hindi animated clips (clip38 onward) go to Instagram. Never post English/horror clips there.
+- In each posting run: after publishing a clip on YouTube, post the SAME clip as a Reel. If no YouTube clip was published in that run, post the oldest Hindi clip that is already public on YouTube but not yet on Instagram (backlog). Max 1 Reel per run, max 5 Reels per IST day.
+- Caption: the Hinglish hook/title (no "#Shorts"), one line call to action (comment / tag a friend / follow), then "Original animation. Hindi voice: AI-generated (SYSPIN TTS, SPIRE Lab, IISc Bengaluru, CC BY 4.0).", sources if the clip states facts, then 6-10 hashtags (#hindireels #reels plus topic tags). Max 2200 characters.
+- Record it in log.csv notes as "ig:<media_id>". A clip with "ig:" in its notes is already on Instagram: never post it twice.
+- Never delete or edit Sarthak's existing Instagram posts. If Instagram returns an error about limits, spam, or account restrictions, stop posting to Instagram and tell Sarthak.
 
 ## Production steps
 1. Trend research (last 24–48h; India first, then global): cricket, Bollywood/OTT news, Indian gaming (BGMI, GTA, Valorant), tech launches, viral news, global game launches and challenges. Use WebSearch (some sources such as TikTok Creative Center and X trending are not readable; note it). Write trend-report.md: top 15 trends with platform, region, why viral, expected lifespan, source links.
