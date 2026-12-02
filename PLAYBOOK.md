@@ -29,6 +29,7 @@ Instagram is ON from 30 Nov 2026 (Hindi animated clips only, see "Instagram Reel
 - Titles, descriptions, Instagram captions and hashtags in English. Keep India-relevant topics welcome (UPI, trains, cricket), explained in simple English.
 - Description credit line: "Animation: original. Voiceover: AI-generated." (no SYSPIN credit needed for English clips).
 - Do not make any new Hindi-voice clips. Hindi clips already uploaded still post normally.
+- TRICK VIDEOS (from 3 Dec 2026, per Sarthak): 2 of each day's clips are trick explainers made with tools/trick_anim.py (neon motion graphics, default "ember" theme, "lang": "en", English voice). Topics: maths tricks (multiply by 11, squares near 50/100, percentages, fast division, divisibility rules, mental subtraction) and general tips & tricks that can be shown step by step. Every trick must be checked: compute every number in the spec with Python before rendering. Show 2 examples (slow, faster), then "the twist"/special case, then "YOUR TURN" with a question for comments. Example spec: examples/trick-x11-spec.json. Never copy another channel's trick sequence or visuals 1:1; vary tricks and examples. Hinglish/Hindi voice is NOT wanted.
 
 ## Content mix (from 26 Nov 2026, per Sarthak): HINDI ANIMATED ONLY
 Every new clip is an original flat-2D cartoon with Hindi voiceover, made with tools/hindi_anim.py (spec format documented at the top of that file; examples: clips/2026-11-26/clip38..41-spec.json). No more English-voice clips.
