@@ -6,6 +6,7 @@ spec.json:
 {
   "lang": "en" | "hi",                 # voice language (en = Piper joe CC0, hi = SYSPIN Hindi via hindi_tts.py)
   "brand": "MATH TRICKS",              # small label at the top
+  "theme": "ember" | "blue",            # colour theme (default ember: teal/black with lime, orange, violet)
   "scenes": [
     {"vo": "spoken line", "sil": 0, "tag": "EXAMPLE 1 - SLOW",
      "els": [ ...elements, shown top to bottom in order, each pops in after the previous... ]}
@@ -31,8 +32,18 @@ W, H, FPS = 1080, 1920, 30
 FB = "/usr/share/fonts/truetype/google-fonts/Poppins-Bold.ttf"
 FM = "/usr/share/fonts/truetype/google-fonts/Poppins-Medium.ttf"
 HERE = os.path.dirname(os.path.abspath(__file__))
-COL = dict(white=(255, 255, 255), yellow=(255, 206, 60), cyan=(64, 214, 255), pink=(255, 70, 130), green=(80, 230, 140),
-           grey=(120, 135, 170), red=(240, 60, 80))
+# Themes. Element colour names stay the same (yellow/cyan/pink = 1st/2nd/3rd accent) so specs work with any theme.
+THEMES = {
+    # default: our own look: dark teal-to-black, lime / orange / violet accents
+    "ember": dict(bg0=(18, 70, 66), bg1=(3, 10, 12), white=(250, 250, 245), yellow=(190, 245, 90), cyan=(255, 160, 70),
+                  pink=(176, 140, 255), green=(90, 230, 160), grey=(120, 150, 150), red=(240, 70, 70),
+                  panel=(8, 26, 26), chipbg=(14, 44, 42), chipline=(50, 100, 95)),
+    "blue": dict(bg0=(28, 58, 150), bg1=(4, 8, 28), white=(255, 255, 255), yellow=(255, 206, 60), cyan=(64, 214, 255),
+                 pink=(255, 70, 130), green=(80, 230, 140), grey=(120, 135, 170), red=(240, 60, 80),
+                 panel=(10, 20, 50), chipbg=(20, 34, 80), chipline=(60, 80, 140)),
+}
+TH = THEMES[SPEC.get("theme", "ember")]
+COL = {k: TH[k] for k in ("white", "yellow", "cyan", "pink", "green", "grey", "red")}
 LANG = SPEC.get("lang", "en")
 
 
@@ -54,7 +65,7 @@ def make_bg():
     y, x = np.mgrid[0:H, 0:W].astype(np.float32)
     d = np.sqrt(((x - W / 2) / W) ** 2 + ((y - H * 0.42) / H) ** 2 * 0.9)
     k = np.clip(d / 0.75, 0, 1)[..., None]
-    c0, c1 = np.array([28, 58, 150], np.float32), np.array([4, 8, 28], np.float32)
+    c0, c1 = np.array(TH["bg0"], np.float32), np.array(TH["bg1"], np.float32)
     img = c0 * (1 - k) ** 1.4 + c1 * (1 - (1 - k) ** 1.4)
     rng = np.random.default_rng(3)
     img += rng.normal(0, 2.0, img.shape)  # fine grain, avoids banding
@@ -113,7 +124,7 @@ def glow_box(img, x0, y0, x1, y1, color, alpha=255, dim=False):
     _local_glow(img, (x0, y0, x1, y1), lambda ld, ox, oy: ld.rounded_rectangle(
         [x0 + ox, y0 + oy, x1 + ox, y1 + oy], radius=26, outline=c + (int(alpha * 0.9),), width=10), 14)
     d = ImageDraw.Draw(img)
-    d.rounded_rectangle([x0, y0, x1, y1], radius=26, fill=(10, 20, 50, int(alpha * 0.85)), outline=c + (alpha,), width=5)
+    d.rounded_rectangle([x0, y0, x1, y1], radius=26, fill=TH["panel"] + (int(alpha * 0.85),), outline=c + (alpha,), width=5)
 
 
 def draw_el(img, el, y, a, t):
@@ -126,7 +137,7 @@ def draw_el(img, el, y, a, t):
         return el.get("h", 40)
     if ty == "chip":
         f = F(30, True)
-        return pill(img, W / 2, y, el["text"], f, COL[el.get("color", "cyan")], (12, 30, 70), COL[el.get("color", "cyan")], alpha) + 16
+        return pill(img, W / 2, y, el["text"], f, COL[el.get("color", "cyan")], TH["chipbg"], COL[el.get("color", "cyan")], alpha) + 16
     if ty == "rule":
         f = F(30)
         return pill(img, W / 2, y, el["text"], f, (255, 255, 255), COL["red"], None, alpha) + 16
@@ -221,9 +232,9 @@ def render():
         d = ImageDraw.Draw(img)
         bf = F(30, True)
         d.ellipse([W / 2 - text_w(d, brand, bf) / 2 - 40, 168, W / 2 - text_w(d, brand, bf) / 2 - 14, 194], fill=COL["yellow"] + (255,))
-        d.text((W / 2 - text_w(d, brand, bf) / 2, 160), brand, font=bf, fill=(230, 236, 255, 255))
+        d.text((W / 2 - text_w(d, brand, bf) / 2, 160), brand, font=bf, fill=COL["white"] + (255,))
         if sc.get("tag"):
-            pill(img, W / 2, 222, sc["tag"], F(24, True), (200, 210, 240), (20, 34, 80), (60, 80, 140))
+            pill(img, W / 2, 222, sc["tag"], F(24, True), (215, 225, 220), TH["chipbg"], TH["chipline"])
         y = 470
         els = sc.get("els", [])
         step = max(0.35, min(0.9, (dur - 0.4) / max(1, len(els))))
