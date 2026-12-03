@@ -21,7 +21,7 @@ Visual blocks ("v"), choose one per scene:
   {"type": "list", "items": ["TIP ONE", "TIP TWO"], "icons": ["check", ...]}   # items appear one by one
   {"type": "compare", "left": {"title": "GALAT", "items": ["..."]}, "right": {"title": "SAHI", "items": ["..."]}}
   {"type": "timer", "secs": 5}
-  {"type": "icon", "name": "bulb|phone|clock|coin|book|heart|star|warning|check|cross|question|water|brain|money|lock|battery", "text": "CAPTION UNDER ICON"}
+  {"type": "icon", "time": "3:15" (clock only: fixed hands), "name": "bulb|phone|clock|coin|book|heart|star|warning|check|cross|question|water|brain|money|lock|battery", "text": "CAPTION UNDER ICON"}
   {"type": "number", "value": 1024, "prefix": "", "suffix": ""}           # count-up number
   {"type": "options", "items": ["A) ...", "B) ...", "C) ..."], "answer": 1, "reveal": false}  # quiz options; reveal highlights answer
 On-screen text must be Latin script (font has no Devanagari). Voice: SYSPIN Hindi male VITS (CC BY 4.0) via hindi_tts.py.
@@ -208,7 +208,7 @@ def bubble(d, x, ybottom, text):
 
 
 # ---------------- icons ----------------
-def icon(d, name, cx, cy, r, t=0):
+def icon(d, name, cx, cy, r, t=0, hm=None):
     lw = max(6, int(r / 10))
     if name == "check":
         d.ellipse([cx - r, cy - r, cx + r, cy + r], fill=GREEN, outline=INK, width=lw)
@@ -228,9 +228,19 @@ def icon(d, name, cx, cy, r, t=0):
         d.ellipse([cx - r * .08, cy + r * .78, cx + r * .08, cy + r * .94], fill=GREYH)
     elif name == "clock":
         d.ellipse([cx - r, cy - r, cx + r, cy + r], fill=WHITE, outline=INK, width=lw)
-        a = t * 2
-        d.line([cx, cy, cx + r * .7 * math.cos(a), cy + r * .7 * math.sin(a)], fill=INK, width=lw)
-        d.line([cx, cy, cx, cy - r * .5], fill=RED, width=lw)
+        if hm:  # fixed time "H:MM": long minute hand (ink), short hour hand (red)
+            hh, mm = (int(x) for x in hm.split(":"))
+            for k in range(12):
+                ta = math.radians(k * 30)
+                d.line([cx + r * .82 * math.sin(ta), cy - r * .82 * math.cos(ta), cx + r * .92 * math.sin(ta), cy - r * .92 * math.cos(ta)], fill=INK, width=lw)
+            ma, ha = math.radians(mm * 6), math.radians((hh % 12) * 30 + mm * 0.5)
+            d.line([cx, cy, cx + r * .75 * math.sin(ma), cy - r * .75 * math.cos(ma)], fill=INK, width=lw)
+            d.line([cx, cy, cx + r * .5 * math.sin(ha), cy - r * .5 * math.cos(ha)], fill=RED, width=int(lw * 1.5))
+            d.ellipse([cx - lw, cy - lw, cx + lw, cy + lw], fill=INK)
+        else:
+            a = t * 2
+            d.line([cx, cy, cx + r * .7 * math.cos(a), cy + r * .7 * math.sin(a)], fill=INK, width=lw)
+            d.line([cx, cy, cx, cy - r * .5], fill=RED, width=lw)
     elif name in ("coin", "money"):
         for k in range(3):
             o = k * r * .25
@@ -333,7 +343,7 @@ def visual(img, d, v, lt, dur, t):
         d.arc([cx - r, cy - r, cx + r, cy + r], -90, -90 + 360 * (1 - (frac_total * secs) % 1), fill=WHITE, width=16)
         ctext(d, cy - 160, str(left), F(260), WHITE, 0)
     elif ty == "icon":
-        icon(d, v.get("name", "bulb"), W / 2, 1000, 230 * (0.8 + 0.2 * ease(lt / 0.4)), t)
+        icon(d, v.get("name", "bulb"), W / 2, 1000, 230 * (0.8 + 0.2 * ease(lt / 0.4)), t, v.get("time"))
         if v.get("text"):
             ctext(d, 1290, v["text"], fit(d, v["text"], 80, 980), WHITE)
     elif ty == "number":
