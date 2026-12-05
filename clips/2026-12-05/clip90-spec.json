@@ -1,0 +1,111 @@
+{
+"lang": "en",
+"palette": "blue",
+"scenes": [
+{
+"hi": "Nosebleed? Don't lie back. Health services say, sit up and lean forward.",
+"cap": "Nosebleed? Don't lie back. *Sit up* and *lean forward*.",
+"v": {
+"type": "host",
+"badge": "FIRST AID",
+"wave": true,
+"shirt": "red"
+}
+},
+{
+"hi": "Step one. Sit down, and lean forward, with your head tilted forward.",
+"cap": "*Sit down* and *lean forward*, head tilted forward.",
+"head": "STEP 1",
+"sub": "SIT. LEAN FORWARD.",
+"v": {
+"type": "compare",
+"left": {
+"title": "NOT THIS",
+"items": [
+"HEAD BACK",
+"LYING FLAT"
+]
+},
+"right": {
+"title": "DO THIS",
+"items": [
+"SIT DOWN",
+"LEAN FORWARD"
+]
+}
+}
+},
+{
+"hi": "Step two. Pinch the soft part of your nose, just above the nostrils, for ten to fifteen minutes.",
+"cap": "*Pinch* the soft part, just above the nostrils, for *10 to 15 minutes*.",
+"head": "STEP 2",
+"sub": "PINCH 10-15 MIN",
+"v": {
+"type": "icon",
+"name": "clock",
+"text": "PINCH FOR 10-15 MINUTES"
+}
+},
+{
+"hi": "Step three. Breathe through your mouth while you pinch.",
+"cap": "*Breathe through your mouth* while you pinch.",
+"head": "STEP 3",
+"v": {
+"type": "icon",
+"name": "check",
+"text": "BREATHE THROUGH YOUR MOUTH"
+}
+},
+{
+"hi": "For the next twenty four hours, try not to blow or pick your nose, avoid hot drinks, and skip heavy lifting.",
+"cap": "Next *24 hours*: no blowing or picking, no *hot drinks*, no *heavy lifting*.",
+"head": "NEXT 24 HOURS",
+"v": {
+"type": "list",
+"items": [
+"DON'T BLOW YOUR NOSE",
+"DON'T PICK IT",
+"NO HOT DRINKS",
+"NO HEAVY LIFTING"
+],
+"icons": [
+"cross",
+"cross",
+"cross",
+"cross"
+]
+}
+},
+{
+"hi": "Get emergency help if it lasts longer than ten to fifteen minutes, if bleeding is heavy, after a blow to the head, or if you feel weak, dizzy, or can't breathe well.",
+"cap": "*Emergency help* if: over *10-15 min*, heavy bleeding, after a *head injury*, weak, dizzy or breathing trouble.",
+"head": "GET HELP IF",
+"v": {
+"type": "list",
+"items": [
+"LASTS OVER 10-15 MIN",
+"HEAVY BLEEDING",
+"AFTER A HEAD INJURY",
+"WEAK, DIZZY, BREATHLESS"
+],
+"icons": [
+"warning",
+"warning",
+"warning",
+"warning"
+]
+}
+},
+{
+"hi": "Sources, the NHS and Ireland's HSE. Links in the description. Share this, it might help someone today.",
+"cap": "Sources: *NHS* and *HSE*. *Share* this, it might help someone today!",
+"v": {
+"type": "host",
+"face": "smile",
+"wave": true,
+"shirt": "red",
+"say": "SHARE IT!"
+}
+}
+]
+}

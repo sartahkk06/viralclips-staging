@@ -1,0 +1,105 @@
+{
+ "clip88": {
+  "file": "clip88-en-joke-gym-burned-12000.mp4",
+  "type": "joke",
+  "rank": 1,
+  "category_id": "23",
+  "renderer": "hindi_anim.py",
+  "title": "His gym app said \"You burned 12,000 this year!\" 😂 #Shorts",
+  "description": "Rohan paid for a full year at the gym. The trainer asks how many times he came. Counting today? Once. Then the gym app sends a proud message... but it wasn't talking about calories.\nTag the friend whose gym card is still brand new!\n\nOriginal joke written for this channel.\n\nAnimation: original. Voiceover: AI-generated.\nFont: Poppins (OFL). No music.\n\n#jokes #funny #comedy #gym #relatable #Shorts",
+  "tags": [
+   "jokes",
+   "funny",
+   "comedy",
+   "gym joke",
+   "relatable",
+   "new year resolution",
+   "office comedy"
+  ],
+  "idea": "Joke: Rohan joined gym in January, first visit in December; app says 'You burned 12,000 this year' = rupees not calories; renews to 'burn even more'",
+  "sources": null,
+  "duration": 35.2
+ },
+ "clip89": {
+  "file": "clip89-en-trick-divisible-by-3-9.mp4",
+  "type": "trick",
+  "rank": 2,
+  "category_id": "27",
+  "renderer": "trick_anim.py",
+  "title": "Does 7452 divide by 9? Know in 3 seconds #Shorts",
+  "description": "Add the digits. If the digit sum divides by 3, the number divides by 3. If it divides by 9, the number divides by 9.\n2481 → 2+4+8+1 = 15 → divisible by 3 (3 × 827), not by 9\n7452 → 7+4+5+2 = 18 → divisible by 9 (9 × 828)\nThe twist: 987654 → digits add to 39 → add again: 3+9 = 12 → divisible by 3 (3 × 329218), not by 9\nYour turn: does 8154 divide by 9? Comment yes or no!\n\nEvery number in this video was checked by calculation.\n\nAnimation: original. Voiceover: AI-generated.\nFont: Poppins (OFL). No music.\n\n#mathtricks #mentalmath #maths #divisibility #learnmaths #Shorts",
+  "tags": [
+   "math tricks",
+   "mental math",
+   "divisibility rule",
+   "divisible by 3",
+   "divisible by 9",
+   "maths trick",
+   "learn maths"
+  ],
+  "idea": "Trick: divisibility by 3 and 9 via digit sum (2481 sum 15 -> /3 not /9; 7452 sum 18 -> /9; twist 987654 sum 39 -> 12 -> /3 not /9; your turn 8154 /9?)",
+  "sources": null,
+  "duration": 59.4
+ },
+ "clip90": {
+  "file": "clip90-en-situation-nosebleed-first-aid.mp4",
+  "type": "situation",
+  "rank": 3,
+  "category_id": "27",
+  "renderer": "hindi_anim.py",
+  "title": "Nosebleed? Don't lie back. Do this instead #Shorts",
+  "description": "What health services advise for a nosebleed:\n1. Sit down and lean forward, head tilted forward.\n2. Pinch the soft part of your nose, just above the nostrils, for 10 to 15 minutes.\n3. Breathe through your mouth.\nFor 24 hours after: try not to blow or pick your nose, avoid hot drinks, avoid heavy lifting.\nGet emergency help if it lasts longer than 10 to 15 minutes, bleeding is heavy, it started after a blow to the head, or you feel weak or dizzy or have trouble breathing.\nThis is general first-aid information, not medical advice for your situation.\n\nSources (read 5 Dec 2026):\nNHS, Nosebleed: https://www.nhs.uk/conditions/nosebleed/\nHSE Ireland, Nosebleed: https://www2.hse.ie/conditions/nosebleed\n\nAnimation: original. Voiceover: AI-generated.\nFont: Poppins (OFL). No music.\n\n#firstaid #nosebleed #healthtips #lifeskills #didyouknow #Shorts",
+  "tags": [
+   "nosebleed",
+   "first aid",
+   "how to stop a nosebleed",
+   "health tips",
+   "life skills",
+   "NHS advice"
+  ],
+  "idea": "Situation: nosebleed first aid (NHS + HSE): sit, lean forward, pinch soft part 10-15 min, breathe through mouth; 24 h no blowing/picking/hot drinks/heavy lifting; emergency signs",
+  "sources": "NHS Nosebleed https://www.nhs.uk/conditions/nosebleed/ (page last reviewed 05 Dec 2023) + HSE https://www2.hse.ie/conditions/nosebleed, both read 5 Dec 2026",
+  "duration": 43.6
+ },
+ "clip91": {
+  "file": "clip91-en-trick-subtract-from-1000.mp4",
+  "type": "trick",
+  "rank": 4,
+  "category_id": "27",
+  "renderer": "trick_anim.py",
+  "title": "Paid ₹1000 for a ₹347 bill? Your change in 2 seconds #Shorts",
+  "description": "Subtracting from 1000? All from 9, the last from 10.\n1000 − 347 → 9−3, 9−4, 10−7 → 653\n1000 − 582 → 4, 1, 8 → 418\nThe twist: ends in 0? Keep the 0 and use the rule on the rest. 1000 − 460 → 9−4, 10−6, then 0 → 540\nYour turn: 1000 − 736 = ? Comment your answer!\n\nEvery number in this video was checked by calculation.\n\nAnimation: original. Voiceover: AI-generated.\nFont: Poppins (OFL). No music.\n\n#mathtricks #mentalmath #maths #subtraction #learnmaths #Shorts",
+  "tags": [
+   "math tricks",
+   "mental math",
+   "subtract from 1000",
+   "subtraction trick",
+   "maths trick",
+   "learn maths",
+   "vedic maths style"
+  ],
+  "idea": "Trick: subtract from 1000 'all from 9, last from 10' (347->653, 582->418, twist 460->540 keep the 0, your turn 736)",
+  "sources": null,
+  "duration": 58.8
+ },
+ "clip92": {
+  "file": "clip92-en-puzzle-brick-weight.mp4",
+  "type": "puzzle",
+  "rank": 5,
+  "category_id": "24",
+  "renderer": "hindi_anim.py",
+  "title": "A brick weighs 1 kg + half a brick. Don't say 1.5! #Shorts",
+  "description": "A brick weighs 1 kg plus half a brick. How heavy is the brick?\nA) 1 kg  B) 1.5 kg  C) 2 kg\nAnswer: C) 2 kg. A whole brick is two halves; one half is the 1 kg, so half a brick weighs 1 kg and the whole brick weighs 2 kg. Check: 1 + half of 2 = 2.\nYour turn: a rope is 6 m plus one third of its own length. How long is the rope? Comment your answer!\n\nClassic puzzle, our own wording. Numbers checked by calculation.\n\nAnimation: original. Voiceover: AI-generated.\nFont: Poppins (OFL). No music.\n\n#puzzle #riddle #brainteaser #maths #iqtest #Shorts",
+  "tags": [
+   "puzzle",
+   "riddle",
+   "brain teaser",
+   "maths puzzle",
+   "logic puzzle",
+   "brick puzzle"
+  ],
+  "idea": "Puzzle: brick weighs 1 kg + half a brick (answer 2 kg); your turn: rope 6 m + a third of itself (9 m)",
+  "sources": null,
+  "duration": 45.7
+ }
+}

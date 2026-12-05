@@ -1,0 +1,9 @@
+{"lang": "en", "palette": "orange", "scenes": [
+{"hi": "A brick weighs one kilo, plus half a brick. How heavy is the brick? Don't say one and a half.", "cap": "A brick weighs *1 kg + half a brick*. Don't say *1.5*!", "v": {"type": "host", "badge": "PUZZLE", "wave": true, "shirt": "blue"}},
+{"hi": "One brick equals one kilo, plus half a brick. How much does it weigh?", "cap": "*1 brick = 1 kg + half a brick*. How heavy?", "head": "1 BRICK = 1 KG + 1/2 BRICK", "v": {"type": "options", "items": ["A) 1 KG", "B) 1.5 KG", "C) 2 KG"], "answer": 2, "reveal": false}},
+{"hi": "Five seconds. Go!", "cap": "*5 seconds*. Go!", "sil": 4, "head": "1 BRICK = 1 KG + 1/2 BRICK", "v": {"type": "timer", "secs": 5}},
+{"hi": "The answer is C. Two kilos!", "cap": "Answer: *C) 2 kg*!", "head": "1 BRICK = 1 KG + 1/2 BRICK", "v": {"type": "options", "items": ["A) 1 KG", "B) 1.5 KG", "C) 2 KG"], "answer": 2, "reveal": true}},
+{"hi": "Here's why. A whole brick is two halves. One half is the one kilo. The other half is, half a brick. So half a brick weighs one kilo, and the whole brick weighs two.", "cap": "Whole brick = *two halves*. One half = *1 kg*. So whole brick = *2 kg*.", "head": "WHY 2 KG", "v": {"type": "list", "items": ["BRICK = HALF + HALF", "ONE HALF = 1 KG", "SO HALF A BRICK = 1 KG", "WHOLE BRICK = 2 KG"], "icons": ["check", "check", "check", "star"]}},
+{"hi": "Check it. One kilo, plus half of two kilos. One plus one. Two kilos. It works.", "cap": "Check: *1 + half of 2 = 1 + 1 = 2 kg*. It works!", "head": "CHECK IT", "v": {"type": "number", "value": 2, "suffix": " KG"}},
+{"hi": "Your turn. A rope is six metres, plus one third of its own length. How long is the rope? Comment your answer.", "cap": "Your turn: a rope is *6 m + one third of itself*. How long? *Comment!*", "v": {"type": "host", "face": "laugh", "wave": true, "shirt": "blue", "say": "HOW LONG?"}}
+]}

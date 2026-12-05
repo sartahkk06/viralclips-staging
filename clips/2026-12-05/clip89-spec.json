@@ -1,0 +1,268 @@
+{
+"lang": "en",
+"brand": "MATH TRICKS",
+"theme": "ember",
+"scenes": [
+{
+"tag": "3-SECOND TEST",
+"vo": "Does seven thousand four hundred fifty two divide by nine? Know it in three seconds, no dividing.",
+"els": [
+{
+"t": "big",
+"text": "7452",
+"op": "/ 9 ?",
+"size": 200
+},
+{
+"t": "result",
+"parts": [
+[
+"YES",
+"green"
+]
+],
+"size": 170
+},
+{
+"t": "cross",
+"text": "Calculator"
+}
+]
+},
+{
+"tag": "THE IDEA",
+"vo": "Rule: add the digits. If the sum divides by three, so does the number. Same for nine.",
+"els": [
+{
+"t": "chip",
+"text": "ADD THE DIGITS",
+"color": "cyan"
+},
+{
+"t": "line",
+"parts": [
+[
+"SUM / 3  ->  NUMBER / 3",
+"yellow"
+]
+],
+"size": 70
+},
+{
+"t": "line",
+"parts": [
+[
+"SUM / 9  ->  NUMBER / 9",
+"pink"
+]
+],
+"size": 70
+}
+]
+},
+{
+"tag": "EXAMPLE 1 - SLOW",
+"vo": "Two thousand four hundred eighty one. Two plus four plus eight plus one. Fifteen.",
+"els": [
+{
+"t": "big",
+"text": "2481",
+"size": 200
+},
+{
+"t": "line",
+"parts": [
+[
+"2 + 4 + 8 + 1 = ",
+"white"
+],
+[
+"15",
+"yellow"
+]
+],
+"size": 90
+}
+]
+},
+{
+"tag": "EXAMPLE 1 - SLOW",
+"vo": "Fifteen divides by three, so the number does too. Three times eight two seven. But fifteen fails nine, so the number fails nine.",
+"els": [
+{
+"t": "big",
+"text": "2481",
+"size": 200,
+"keep": 1
+},
+{
+"t": "boxes",
+"boxes": [
+{
+"label": "BY 3",
+"value": "YES",
+"color": "green"
+},
+{
+"label": "BY 9",
+"value": "NO",
+"color": "pink"
+}
+]
+},
+{
+"t": "line",
+"parts": [
+[
+"2481 = 3 x 827",
+"yellow"
+]
+],
+"size": 80
+}
+]
+},
+{
+"tag": "EXAMPLE 2 - FASTER",
+"vo": "Faster. Seven, four, five, two. Eighteen. That divides by nine. So yes, it's nine times eight two eight.",
+"els": [
+{
+"t": "big",
+"text": "7452",
+"size": 200
+},
+{
+"t": "line",
+"parts": [
+[
+"7 + 4 + 5 + 2 = ",
+"white"
+],
+[
+"18",
+"pink"
+]
+],
+"size": 90
+},
+{
+"t": "result",
+"parts": [
+[
+"9 x 828",
+"pink"
+]
+],
+"size": 150
+}
+]
+},
+{
+"tag": "THE TWIST",
+"vo": "The twist. Nine eight seven six five four. Digits add to thirty nine. Too big? Add again. Three plus nine, twelve.",
+"els": [
+{
+"t": "big",
+"text": "987654",
+"size": 180
+},
+{
+"t": "line",
+"parts": [
+[
+"9+8+7+6+5+4 = ",
+"white"
+],
+[
+"39",
+"yellow"
+]
+],
+"size": 80
+},
+{
+"t": "line",
+"parts": [
+[
+"3 + 9 = ",
+"white"
+],
+[
+"12",
+"cyan"
+]
+],
+"size": 90
+},
+{
+"t": "rule",
+"text": "SUM TOO BIG? ADD AGAIN"
+}
+]
+},
+{
+"tag": "THE TWIST",
+"vo": "Twelve divides by three, not nine. So this number divides by three, but not by nine.",
+"els": [
+{
+"t": "big",
+"text": "987654",
+"size": 180,
+"keep": 1
+},
+{
+"t": "boxes",
+"boxes": [
+{
+"label": "BY 3",
+"value": "YES",
+"color": "green"
+},
+{
+"label": "BY 9",
+"value": "NO",
+"color": "pink"
+}
+]
+},
+{
+"t": "line",
+"parts": [
+[
+"987654 = 3 x 329218",
+"yellow"
+]
+],
+"size": 70
+}
+]
+},
+{
+"tag": "YOUR TURN",
+"vo": "Your turn. Does eight thousand one hundred fifty four divide by nine? Comment yes or no, and follow for a new trick every day.",
+"sil": 1.0,
+"els": [
+{
+"t": "gap",
+"h": 120
+},
+{
+"t": "big",
+"text": "8154",
+"op": "/ 9 ?",
+"size": 240
+},
+{
+"t": "result",
+"parts": [
+[
+"YES / NO ?",
+"pink"
+]
+],
+"size": 150
+}
+]
+}
+]
+}
