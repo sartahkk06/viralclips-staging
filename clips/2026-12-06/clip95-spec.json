@@ -1,0 +1,10 @@
+{"lang": "en", "palette": "blue", "scenes": [
+{"hi": "You write every number from one to one hundred. How many times do you write the digit nine?", "cap": "Write *1* *to* *100*. How many times do you write the digit *9*?", "v": {"type": "host", "badge": "PUZZLE", "wave": true, "shirt": "green"}},
+{"hi": "Is it ten, eleven, or twenty?", "cap": "Is it *10*, *11* or *20*?", "head": "HOW MANY 9s IN 1 TO 100?", "v": {"type": "options", "items": ["A) 10", "B) 11", "C) 20"], "answer": 2, "reveal": false}},
+{"hi": "Five seconds. Go!", "cap": "*5* *seconds*. Go!", "sil": 4, "head": "HOW MANY 9s IN 1 TO 100?", "v": {"type": "timer", "secs": 5}},
+{"hi": "The answer is C. Twenty!", "cap": "Answer: *C)* *20*!", "head": "HOW MANY 9s IN 1 TO 100?", "v": {"type": "options", "items": ["A) 10", "B) 11", "C) 20"], "answer": 2, "reveal": true}},
+{"hi": "First, the nine at the end. Nine, nineteen, twenty nine, all the way to ninety nine. That's ten nines.", "cap": "Nine at the *end*: 9, 19, 29 ... 99 = *10* *nines*", "head": "LAST DIGIT 9", "v": {"type": "list", "items": ["9  19  29  39  49", "59  69  79  89  99", "= 10 NINES"], "icons": ["check", "check", "star"]}},
+{"hi": "Now the nine at the front. Ninety, ninety one, up to ninety nine. Another ten.", "cap": "Nine at the *front*: 90, 91 ... 99 = *10* *more*", "head": "FIRST DIGIT 9", "v": {"type": "list", "items": ["90  91  92  93  94", "95  96  97  98  99", "= 10 MORE"], "icons": ["check", "check", "star"]}},
+{"hi": "The trap is ninety nine. It has two nines, and it is easy to count it only once. Ten plus ten, twenty.", "cap": "The trap: *99* *has* *TWO* *nines*. 10 + 10 = *20*", "head": "THE TRAP: 99", "v": {"type": "number", "value": 20, "suffix": " NINES"}},
+{"hi": "Your turn. From one to one hundred, how many times do you write the digit one? Careful. Comment your answer.", "cap": "Your turn: how many times do you write the digit *1* from 1 to 100? *Comment!*", "v": {"type": "host", "face": "laugh", "wave": true, "shirt": "green", "say": "HOW MANY 1s?"}}
+]}
