@@ -1,0 +1,10 @@
+{"lang": "en", "palette": "green", "scenes": [
+{"hi": "A snail is at the bottom of a ten metre well. Every day it climbs up three metres. Every night it slides back two.", "cap": "A snail in a *10* *m* well. Climbs *3* *m* every day, slides back *2* *m* every night.", "v": {"type": "host", "badge": "PUZZLE", "wave": true, "shirt": "blue"}},
+{"hi": "How many days to get out? Ten, eight, or seven?", "cap": "How many *days* to get out? *10*, *8* or *7*?", "head": "UP 3 BY DAY, DOWN 2 BY NIGHT", "v": {"type": "options", "items": ["A) 10 DAYS", "B) 8 DAYS", "C) 7 DAYS"], "answer": 1, "reveal": false}},
+{"hi": "Five seconds. Go!", "cap": "*5* *seconds*. Go!", "sil": 4, "head": "10 METRE WELL", "v": {"type": "timer", "secs": 5}},
+{"hi": "The answer is B. Eight days!", "cap": "Answer: *B)* *8* *days*!", "head": "10 METRE WELL", "v": {"type": "options", "items": ["A) 10 DAYS", "B) 8 DAYS", "C) 7 DAYS"], "answer": 1, "reveal": true}},
+{"hi": "Most people say ten, because up three, down two, is one metre a day.", "cap": "Most say *10*: up 3, down 2 = *1* *metre* *a* *day*.", "head": "THE TRAP", "v": {"type": "compare", "left": {"title": "THE TRAP", "items": ["1 M A DAY", "10 DAYS"]}, "right": {"title": "BUT...", "items": ["LAST DAY", "NO SLIDE"]}}},
+{"hi": "But after seven days and seven nights, the snail is at seven metres.", "cap": "After *7* *days* and *7* *nights*, it's at *7* *metres*.", "head": "AFTER 7 NIGHTS", "v": {"type": "number", "value": 7, "suffix": " METRES"}},
+{"hi": "On day eight it climbs three more, reaches ten, and it's out. No night slide.", "cap": "Day *8*: climbs 3 more, reaches *10* and it's *out*. No night slide!", "head": "DAY 8", "v": {"type": "icon", "name": "check", "text": "7 + 3 = 10. OUT!"}},
+{"hi": "Your turn. A twenty metre well. Up five every day, down three every night. How many days? Comment your answer.", "cap": "Your turn: *20* *m* well, up *5*, down *3*. How many *days*? *Comment!*", "v": {"type": "host", "face": "laugh", "wave": true, "shirt": "blue", "say": "HOW MANY DAYS?"}}
+]}
