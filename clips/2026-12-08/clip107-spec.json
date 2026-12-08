@@ -1,0 +1,10 @@
+{"lang": "en", "palette": "orange", "scenes": [
+{"hi": "Ten friends meet at a party. Everyone shakes hands with everyone else, exactly once.", "cap": "*10* *friends*. Everyone shakes hands with everyone, *exactly* *once*.", "v": {"type": "host", "badge": "PUZZLE", "wave": true, "shirt": "green"}},
+{"hi": "How many handshakes in total? A hundred, ninety, or forty five?", "cap": "How many *handshakes*? *100*, *90* or *45*?", "head": "10 FRIENDS", "v": {"type": "options", "items": ["A) 100", "B) 90", "C) 45"], "answer": 2, "reveal": false}},
+{"hi": "Five seconds. Go!", "cap": "*5* *seconds*. Go!", "sil": 4, "head": "10 FRIENDS", "v": {"type": "timer", "secs": 5}},
+{"hi": "The answer is C. Forty five!", "cap": "Answer: *C)* *45*!", "head": "10 FRIENDS", "v": {"type": "options", "items": ["A) 100", "B) 90", "C) 45"], "answer": 2, "reveal": true}},
+{"hi": "Each person shakes hands with the nine others. Ten times nine, is ninety.", "cap": "Each person shakes *9* hands. *10* *x* *9* = *90*.", "head": "STEP 1", "v": {"type": "number", "value": 90, "suffix": ""}},
+{"hi": "But one handshake needs two people. When Amit shakes Riya's hand, it's counted for Amit and for Riya. Counted twice!", "cap": "One handshake = *two* *people*. Amit and Riya: *counted* *twice!*", "head": "THE CATCH", "v": {"type": "chars", "people": [{"role": "man", "shirt": "blue", "label": "AMIT", "face": "smile", "say": "1 HANDSHAKE"}, {"role": "woman", "shirt": "pink", "label": "RIYA", "face": "smile", "say": "NOT 2!"}]}},
+{"hi": "So ninety divided by two. Forty five handshakes.", "cap": "*90* */* *2* = *45* handshakes.", "head": "90 / 2", "v": {"type": "icon", "name": "check", "text": "90 / 2 = 45"}},
+{"hi": "Your turn. Six friends, everyone shakes hands once. How many handshakes? Comment your answer.", "cap": "Your turn: *6* *friends*. How many *handshakes*? *Comment!*", "v": {"type": "host", "face": "laugh", "wave": true, "shirt": "green", "say": "6 FRIENDS?"}}
+]}
