@@ -1,0 +1,110 @@
+{
+ "clip108": {
+  "file": "clip108-en-joke-dadaji-video-call.mp4",
+  "type": "joke",
+  "rank": 1,
+  "category_id": "23",
+  "renderer": "hindi_anim.py",
+  "title": "Dadaji's first video call: 10 minutes of ceiling fan 😂 #Shorts",
+  "description": "Dadaji made his first video call. For ten whole minutes, all we could see was the ceiling fan... or was that the plan all along?\nTag the family member who's smarter than they look on video calls!\n\nOriginal joke written for this channel.\n\nAnimation: original. Voiceover: AI-generated.\nFont: Poppins (OFL). No music.\n\n#jokes #funny #videocall #family #grandpa #familyhumor #Shorts",
+  "tags": [
+   "jokes",
+   "funny",
+   "video call",
+   "family humor",
+   "grandpa",
+   "dadaji",
+   "family jokes"
+  ],
+  "idea": "Joke: Dadaji's first video call shows only the ceiling fan for 10 min ('I see your ear'); 'hold it in front of your face!' -> 'I know how to hold a phone. See the dust? You haven't visited in two months. Come Sunday, bring a cloth.'",
+  "sources": null,
+  "duration": 42.9
+ },
+ "clip109": {
+  "file": "clip109-en-trick-round-and-adjust.mp4",
+  "type": "trick",
+  "rank": 2,
+  "category_id": "27",
+  "renderer": "trick_anim.py",
+  "title": "487 + 296 in your head? Round up, then fix it #Shorts",
+  "description": "The round-and-adjust trick: round the awkward number to a nice one, then fix the extra.\n487 + 296 → 487 + 300 = 787, minus 4 = 783\n1358 + 497 → 1858, minus 3 = 1855\nThe twist (subtracting): 634 − 298 → 634 − 300 = 334, you took 2 too many, so add 2 back = 336\nYour turn: 562 + 399 = ? Comment your answer!\n\nEvery number in this video was checked by calculation.\n\nAnimation: original. Voiceover: AI-generated.\nFont: Poppins (OFL). No music.\n\n#mathtricks #mentalmath #maths #addition #learnmaths #Shorts",
+  "tags": [
+   "math tricks",
+   "mental math",
+   "addition trick",
+   "rounding",
+   "maths trick",
+   "learn maths",
+   "quick maths"
+  ],
+  "idea": "Trick: round and adjust (487+296 -> +300-4 = 783; 1358+497 -> +500-3 = 1855; twist 634-298 -> -300+2 = 336); your turn 562+399 (961)",
+  "sources": null,
+  "duration": 50.4
+ },
+ "clip110": {
+  "file": "clip110-en-informative-phone-dies-in-cold.mp4",
+  "type": "informative",
+  "rank": 3,
+  "category_id": "28",
+  "renderer": "hindi_anim.py",
+  "title": "Phone switched off at 40% in the cold? It's not broken #Shorts",
+  "description": "Your phone showed 40% and then switched off in the cold? Apple says iPhones are designed for 0 to 35 °C. Colder than that, battery life can be shortened for a while, the phone may turn off, and charging can slow down or pause, because cold affects the chemical reactions inside the battery. The good news: it's temporary. Battery life returns to normal once the phone is somewhere warmer.\nHas your phone ever died in the cold? Comment where!\n\nSources (read 9 Dec 2026):\n- Apple Support, 'If your iPhone or iPad gets too hot or too cold': https://support.apple.com/118431\n- Idaho National Laboratory, 'Electric vehicles' (cold temperatures impact the electrochemical reactions within the cell): https://inl.gov/feature-story/electric-vehicles/\n\nAnimation: original. Voiceover: AI-generated.\nFont: Poppins (OFL). No music.\n\n#phonetips #battery #winter #techtips #science #Shorts",
+  "tags": [
+   "phone battery",
+   "cold weather",
+   "battery tips",
+   "winter",
+   "tech tips",
+   "iphone battery",
+   "science"
+  ],
+  "idea": "Informative (Apple Support + INL): iPhones designed for 0-35 C; colder -> battery life temporarily shorter, may turn off, charging slow/paused; cold affects the battery's chemical reactions; temporary, back to normal when warmer",
+  "sources": [
+   "https://support.apple.com/118431",
+   "https://inl.gov/feature-story/electric-vehicles/"
+  ],
+  "duration": 48.1
+ },
+ "clip111": {
+  "file": "clip111-en-trick-square-the-middle.mp4",
+  "type": "trick",
+  "rank": 4,
+  "category_id": "27",
+  "renderer": "trick_anim.py",
+  "title": "23 × 17 in 3 seconds? Square the middle #Shorts",
+  "description": "When two numbers are the same distance from an easy middle number: square the middle, then subtract the gap squared.\n23 × 17 → middle 20, gap 3 → 400 − 9 = 391\n42 × 38 → middle 40, gap 2 → 1600 − 4 = 1596\nThe twist: a bigger gap still works. 65 × 55 → 3600 − 25 = 3575\nYour turn: 34 × 26 = ? Comment your answer!\n\nEvery number in this video was checked by calculation.\n\nAnimation: original. Voiceover: AI-generated.\nFont: Poppins (OFL). No music.\n\n#mathtricks #mentalmath #maths #multiplication #learnmaths #Shorts",
+  "tags": [
+   "math tricks",
+   "mental math",
+   "multiplication trick",
+   "difference of squares",
+   "maths trick",
+   "learn maths",
+   "quick maths"
+  ],
+  "idea": "Trick: square the middle minus gap squared (23x17 = 400-9 = 391; 42x38 = 1600-4 = 1596; twist 65x55 = 3600-25 = 3575); your turn 34x26 (884)",
+  "sources": null,
+  "duration": 55.1
+ },
+ "clip112": {
+  "file": "clip112-en-puzzle-two-fathers-two-sons.mp4",
+  "type": "puzzle",
+  "rank": 5,
+  "category_id": "24",
+  "renderer": "hindi_anim.py",
+  "title": "2 fathers, 2 sons, 3 fish, one each. How? #Shorts",
+  "description": "Two fathers and two sons went fishing. They caught three fish, nobody cut a fish, and everyone got exactly one. How many people went fishing?\nAnswer in the video. Then try the bonus: a farmer has 17 sheep and all but 9 run away. How many are left? Comment your answer!\n\nClassic puzzle, retold in our own words.\n\nAnimation: original. Voiceover: AI-generated.\nFont: Poppins (OFL). No music.\n\n#puzzle #riddle #brainteaser #logicpuzzle #iqtest #Shorts",
+  "tags": [
+   "puzzle",
+   "riddle",
+   "brain teaser",
+   "logic puzzle",
+   "fathers and sons riddle",
+   "tricky questions",
+   "riddles with answers"
+  ],
+  "idea": "Puzzle: 2 fathers + 2 sons, 3 fish, one each -> 3 people (grandpa, dad, boy; dad counts twice); your turn 17 sheep, all but 9 run away (9)",
+  "sources": null,
+  "duration": 43.5
+ }
+}

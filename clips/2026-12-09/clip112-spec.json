@@ -1,0 +1,10 @@
+{"lang": "en", "palette": "blue", "scenes": [
+{"hi": "Two fathers and two sons went fishing. They caught three fish. And everyone got exactly one fish.", "cap": "*2* *fathers* and *2* *sons* went fishing. *3* *fish*. Everyone got *exactly* *one*.", "v": {"type": "host", "badge": "PUZZLE", "wave": true, "shirt": "teal"}},
+{"hi": "Nobody cut a fish, and nobody went home empty. So how many people went fishing?", "cap": "No fish was cut. Nobody went home empty. How many *people* went?", "head": "3 FISH", "v": {"type": "options", "items": ["A) 4 PEOPLE", "B) 3 PEOPLE", "C) 2 PEOPLE"], "answer": 1, "reveal": false}},
+{"hi": "Five seconds. Think!", "cap": "*5* *seconds*. Think!", "sil": 4, "head": "3 FISH", "v": {"type": "timer", "secs": 5}},
+{"hi": "The answer is B. Only three people!", "cap": "Answer: *B)* only *3* *people*!", "head": "3 FISH", "v": {"type": "options", "items": ["A) 4 PEOPLE", "B) 3 PEOPLE", "C) 2 PEOPLE"], "answer": 1, "reveal": true}},
+{"hi": "A grandfather, his son, and his grandson.", "cap": "A *grandfather*, his *son*, and his *grandson*.", "head": "3 PEOPLE", "v": {"type": "chars", "people": [{"role": "elder", "shirt": "brown", "label": "GRANDPA", "face": "smile"}, {"role": "man", "shirt": "blue", "label": "DAD", "face": "smile"}, {"role": "kid", "shirt": "orange", "label": "BOY", "face": "laugh"}]}},
+{"hi": "Dad is a father, and also a son. So he counts twice. Two fathers, two sons, but only three people.", "cap": "Dad is a *father* AND a *son*. He *counts* *twice*.", "head": "THE CATCH", "v": {"type": "list", "items": ["FATHERS: GRANDPA, DAD", "SONS: DAD, BOY", "PEOPLE: 3"], "icons": ["check", "check", "check"]}},
+{"hi": "Three people, three fish. One each.", "cap": "*3* *people*, *3* *fish*. *One* *each*.", "head": "1 FISH EACH", "v": {"type": "number", "value": 3, "suffix": " FISH"}},
+{"hi": "Your turn. A farmer has seventeen sheep. All but nine run away. How many are left? Comment your answer.", "cap": "Your turn: *17* *sheep*. *All* *but* *9* run away. How many are *left*? *Comment!*", "v": {"type": "host", "face": "laugh", "wave": true, "shirt": "teal", "say": "17 SHEEP?"}}
+]}
