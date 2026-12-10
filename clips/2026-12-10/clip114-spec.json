@@ -1,0 +1,319 @@
+{
+"lang": "en",
+"brand": "MATH TRICKS",
+"theme": "ember",
+"scenes": [
+{
+"tag": "3-SECOND TRICK",
+"vo": "Thirteen times fourteen? One hundred eighty two. Any two teen numbers, in your head.",
+"els": [
+{
+"t": "big",
+"text": "13",
+"op": "x 14"
+},
+{
+"t": "result",
+"parts": [
+[
+"= ",
+"yellow"
+],
+[
+"182",
+"yellow"
+]
+],
+"size": 170
+},
+{
+"t": "cross",
+"text": "Calculator"
+}
+]
+},
+{
+"tag": "STEP 1",
+"vo": "Step one. Add the first number to the last digit of the second. Thirteen plus four, seventeen.",
+"els": [
+{
+"t": "big",
+"text": "13",
+"op": "x 14",
+"keep": 1
+},
+{
+"t": "line",
+"parts": [
+[
+"13 + ",
+"white"
+],
+[
+"4",
+"cyan"
+],
+[
+"  =  ",
+"white"
+],
+[
+"17",
+"yellow"
+]
+]
+},
+{
+"t": "chip",
+"text": "FIRST NUMBER + OTHER LAST DIGIT",
+"color": "cyan"
+}
+]
+},
+{
+"tag": "STEP 2",
+"vo": "Step two. Add a zero. One hundred seventy.",
+"els": [
+{
+"t": "big",
+"text": "13",
+"op": "x 14",
+"keep": 1
+},
+{
+"t": "line",
+"parts": [
+[
+"17",
+"yellow"
+],
+[
+"  >  ",
+"grey"
+],
+[
+"170",
+"yellow"
+]
+]
+},
+{
+"t": "chip",
+"text": "ADD A ZERO",
+"color": "yellow"
+}
+]
+},
+{
+"tag": "STEP 3",
+"vo": "Step three. Multiply the last digits. Three times four, twelve.",
+"els": [
+{
+"t": "big",
+"text": "13",
+"op": "x 14",
+"keep": 1
+},
+{
+"t": "boxes",
+"boxes": [
+{
+"label": "TENS PART",
+"value": "170",
+"color": "yellow"
+},
+{
+"label": "LAST DIGITS",
+"value": "12",
+"color": "pink"
+}
+]
+},
+{
+"t": "line",
+"parts": [
+[
+"3 x 4 = ",
+"white"
+],
+[
+"12",
+"pink"
+]
+]
+}
+]
+},
+{
+"tag": "ADD THEM",
+"vo": "Add them. One seventy plus twelve. One hundred eighty two!",
+"els": [
+{
+"t": "big",
+"text": "13",
+"op": "x 14",
+"keep": 1
+},
+{
+"t": "line",
+"parts": [
+[
+"170",
+"yellow"
+],
+[
+" + ",
+"white"
+],
+[
+"12",
+"pink"
+]
+]
+},
+{
+"t": "result",
+"parts": [
+[
+"182",
+"green"
+]
+],
+"size": 220
+}
+]
+},
+{
+"tag": "EXAMPLE 2 - FASTER",
+"vo": "Faster. Sixteen times eighteen. Sixteen plus eight, two forty. Six times eight, forty eight. Two hundred eighty eight.",
+"els": [
+{
+"t": "big",
+"text": "16",
+"op": "x 18"
+},
+{
+"t": "boxes",
+"boxes": [
+{
+"label": "16 + 8 > 240",
+"value": "240",
+"color": "yellow"
+},
+{
+"label": "6 x 8",
+"value": "48",
+"color": "pink"
+}
+]
+},
+{
+"t": "result",
+"parts": [
+[
+"288",
+"green"
+]
+],
+"size": 200
+}
+]
+},
+{
+"tag": "THE TWIST",
+"vo": "The twist. Seventeen times nineteen. Seventeen plus nine, two sixty. Seven times nine, sixty three. Two digits? Just add it.",
+"els": [
+{
+"t": "big",
+"text": "17",
+"op": "x 19"
+},
+{
+"t": "boxes",
+"boxes": [
+{
+"label": "17 + 9 > 260",
+"value": "260",
+"color": "yellow"
+},
+{
+"label": "7 x 9",
+"value": "63",
+"color": "pink"
+}
+]
+},
+{
+"t": "rule",
+"text": "BIG LAST PRODUCT? JUST ADD IT"
+}
+]
+},
+{
+"tag": "THE TWIST",
+"vo": "Two sixty plus sixty three. Three hundred twenty three.",
+"els": [
+{
+"t": "big",
+"text": "17",
+"op": "x 19",
+"keep": 1
+},
+{
+"t": "line",
+"parts": [
+[
+"260",
+"yellow"
+],
+[
+" + ",
+"white"
+],
+[
+"63",
+"pink"
+]
+]
+},
+{
+"t": "result",
+"parts": [
+[
+"323",
+"green"
+]
+],
+"size": 220
+}
+]
+},
+{
+"tag": "YOUR TURN",
+"vo": "Your turn. Fourteen times sixteen. Comment your answer, and follow for a new trick every day.",
+"sil": 1.0,
+"els": [
+{
+"t": "gap",
+"h": 120
+},
+{
+"t": "big",
+"text": "14",
+"op": "x 16",
+"size": 260
+},
+{
+"t": "result",
+"parts": [
+[
+"= ?",
+"pink"
+]
+],
+"size": 220
+}
+]
+}
+]
+}

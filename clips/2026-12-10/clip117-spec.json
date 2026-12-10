@@ -1,0 +1,10 @@
+{"lang": "en", "palette": "green", "scenes": [
+{"hi": "Riya says: two days ago, I was twenty. Next year, I will turn twenty three. And she is not lying.", "cap": "*2* *days* *ago* I was *20*. *Next* *year* I'll turn *23*. Not lying!", "v": {"type": "chars", "people": [{"role": "woman", "shirt": "pink", "label": "RIYA", "face": "smile", "wave": true, "say": "20 TO 23?"}]}},
+{"hi": "How is that possible?", "cap": "How is that *possible*?", "head": "20 TO 23?", "v": {"type": "options", "items": ["A) IT'S A LEAP YEAR", "B) BIRTHDAY ON 31 DEC", "C) IMPOSSIBLE"], "answer": 1, "reveal": false}},
+{"hi": "Five seconds. Think!", "cap": "*5* *seconds*. Think!", "sil": 4, "head": "20 TO 23?", "v": {"type": "timer", "secs": 5}},
+{"hi": "The answer is B. Her birthday is on the thirty first of December.", "cap": "Answer: *B)* her birthday is *31* *December*!", "head": "20 TO 23?", "v": {"type": "options", "items": ["A) IT'S A LEAP YEAR", "B) BIRTHDAY ON 31 DEC", "C) IMPOSSIBLE"], "answer": 1, "reveal": true}},
+{"hi": "She says it on the first of January. Two days ago, on the thirtieth, she was twenty. On the thirty first, she turned twenty one.", "cap": "She says it on *1* *Jan*. *30* *Dec*: *20*. *31* *Dec*: *21*.", "head": "SAID ON 1 JAN", "v": {"type": "list", "items": ["30 DEC: AGE 20", "31 DEC: TURNS 21", "1 JAN: SHE SAYS IT"], "icons": ["clock", "star", "check"]}},
+{"hi": "This December, she turns twenty two. And next December, twenty three.", "cap": "This December: *22*. Next December: *23*.", "head": "THE CATCH", "v": {"type": "list", "items": ["THIS YEAR, 31 DEC: 22", "NEXT YEAR, 31 DEC: 23"], "icons": ["check", "check"]}},
+{"hi": "Twenty to twenty three, in one sentence. It's all about the date.", "cap": "*20* to *23*. It's all about the *date*.", "head": "NO MAGIC", "v": {"type": "number", "value": 23, "suffix": " YEARS"}},
+{"hi": "Your turn. Some months have thirty days, some have thirty one. How many months have twenty eight days? Comment your answer.", "cap": "Your turn: how many months have *28* *days*? *Comment!*", "v": {"type": "host", "face": "laugh", "wave": true, "shirt": "green", "say": "28 DAYS?"}}
+]}

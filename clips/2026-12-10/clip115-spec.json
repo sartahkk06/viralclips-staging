@@ -1,0 +1,121 @@
+{
+"lang": "en",
+"palette": "blue",
+"scenes": [
+{
+"hi": "A coal or charcoal fire in a closed room on a cold night? Please don't. Here's why.",
+"cap": "*Coal* *fire* in a *closed* *room* on a cold night? Please *don't*.",
+"head": "COLD NIGHT?",
+"v": {
+"type": "icon",
+"name": "warning",
+"text": "CLOSED ROOM + COAL FIRE"
+}
+},
+{
+"hi": "Burning fuel like charcoal makes carbon monoxide. A gas with no colour, and no smell.",
+"cap": "Burning *charcoal* makes *carbon* *monoxide*. *No* *colour*. *No* *smell*.",
+"head": "CARBON MONOXIDE",
+"v": {
+"type": "icon",
+"name": "question",
+"text": "NO COLOUR. NO SMELL."
+}
+},
+{
+"hi": "The CDC says people who are sleeping can die from it before they even get symptoms.",
+"cap": "CDC: people who are *sleeping* can die *before* *any* *symptoms*.",
+"head": "WHILE YOU SLEEP",
+"v": {
+"type": "icon",
+"name": "clock",
+"time": "2:00",
+"text": "NO WARNING WHILE ASLEEP"
+}
+},
+{
+"hi": "Early signs can feel like the flu. Headache, dizziness, weakness, upset stomach, confusion.",
+"cap": "Early signs feel like *flu*: *headache*, *dizziness*, *weakness*, *confusion*.",
+"head": "EARLY SIGNS",
+"v": {
+"type": "list",
+"items": [
+"HEADACHE",
+"DIZZINESS",
+"WEAKNESS",
+"UPSET STOMACH",
+"CONFUSION"
+],
+"icons": [
+"warning",
+"warning",
+"warning",
+"warning",
+"warning"
+]
+}
+},
+{
+"hi": "CDC rules. Never burn charcoal indoors. Never heat your home with a gas oven. Put a carbon monoxide detector near where you sleep.",
+"cap": "*Never* burn charcoal *indoors*. Put a *CO* *detector* near where you *sleep*.",
+"head": "CDC RULES",
+"v": {
+"type": "compare",
+"left": {
+"title": "NEVER",
+"items": [
+"CHARCOAL INDOORS",
+"GAS OVEN AS HEATER",
+"GENERATOR INSIDE"
+]
+},
+"right": {
+"title": "DO",
+"items": [
+"CO DETECTOR",
+"NEAR BEDS",
+"YEARLY SERVICE"
+]
+}
+}
+},
+{
+"hi": "Headache or dizziness near a heater? The NHS says: switch off the source if you can, get outdoors, and get medical advice.",
+"cap": "Feel it? *Switch* *off* the source, get *outdoors*, get *medical* *advice*.",
+"head": "FEEL IT?",
+"v": {
+"type": "list",
+"items": [
+"SWITCH OFF THE SOURCE",
+"GET OUTDOORS",
+"GET MEDICAL ADVICE"
+],
+"icons": [
+"check",
+"check",
+"check"
+]
+}
+},
+{
+"hi": "In India, dial one one two for emergency help.",
+"cap": "In India, dial *112* for *emergency* help.",
+"head": "EMERGENCY",
+"v": {
+"type": "icon",
+"name": "phone",
+"text": "DIAL 112"
+}
+},
+{
+"hi": "Share this with someone who keeps a fire burning at night. Stay warm, stay safe.",
+"cap": "*Share* this with someone who needs it. Stay *warm*, stay *safe*.",
+"v": {
+"type": "host",
+"wave": true,
+"shirt": "blue",
+"say": "STAY SAFE!"
+}
+}
+]
+}
