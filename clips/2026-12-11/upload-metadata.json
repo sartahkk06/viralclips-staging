@@ -1,0 +1,107 @@
+{
+ "clip118": {
+  "file": "clip118-en-joke-map-recalculating.mp4",
+  "type": "joke",
+  "rank": 1,
+  "category_id": "23",
+  "renderer": "hindi_anim.py",
+  "title": "Papa ignored the map 5 times. Then the phone gave up 😂 #Shorts",
+  "description": "Papa has driven this road for 20 years. The map says turn left. Papa goes straight. Recalculating... five times. Then the phone finally says: 'Okay. Just follow Papa.'\nTag the person who never listens to the map!\n\nOriginal joke written for this channel.\n\nAnimation: original. Voiceover: AI-generated.\nFont: Poppins (OFL). No music.\n\n#jokes #funny #familyjokes #roadtrip #dadjokes #comedy #Shorts",
+  "tags": [
+   "jokes",
+   "funny",
+   "family jokes",
+   "road trip",
+   "map recalculating",
+   "dad jokes",
+   "comedy"
+  ],
+  "idea": "Joke: Papa ignores the phone map (turn left / right / U-turn -> 'straight', 20 years on this road); 'recalculating' x5; Rinku: 'it's trying its best' / 'so am I'; phone: 'Okay. Just follow Papa.' Papa: 'Finally, someone in this family listens to me.'",
+  "sources": null,
+  "duration": 42.8
+ },
+ "clip119": {
+  "file": "clip119-en-trick-times-101.mp4",
+  "type": "trick",
+  "rank": 2,
+  "category_id": "27",
+  "renderer": "trick_anim.py",
+  "title": "47 × 101 in 2 seconds? Write it twice #Shorts",
+  "description": "Any two-digit number × 101: just write the number twice.\n47 × 101 = 4747 (because 101 = 100 + 1 → 4700 + 47)\n83 × 101 = 8383\nThe twist: 3 digits don't work that way. 235 × 101 = 23500 + 235 = 23735\nYour turn: 64 × 101 = ? Comment your answer!\n\nEvery number in this video was checked by calculation.\n\nAnimation: original. Voiceover: AI-generated.\nFont: Poppins (OFL). No music.\n\n#mathtricks #mentalmath #maths #multiplication #learnmaths #Shorts",
+  "tags": [
+   "math tricks",
+   "mental math",
+   "multiply by 101",
+   "multiplication trick",
+   "maths trick",
+   "learn maths",
+   "quick maths"
+  ],
+  "idea": "Trick: x101 = write it twice (47x101 = 4700+47 = 4747; 83x101 = 8383; twist 3 digits 235x101 = 23500+235 = 23735); your turn 64x101 (6464)",
+  "sources": null,
+  "duration": 59.5
+ },
+ "clip120": {
+  "file": "clip120-en-info-wrinkly-fingers.mp4",
+  "type": "informative",
+  "rank": 3,
+  "category_id": "27",
+  "renderer": "hindi_anim.py",
+  "title": "Why do fingers wrinkle in water? It's your nerves #Shorts",
+  "description": "It's not just skin soaking up water. Since the 1930s scientists have known that fingers with damaged nerves don't wrinkle in water. Wrinkling is an active process: the nervous system makes blood vessels under the skin narrow, the fingertip loses a little volume and the skin folds.\nWhy? One idea is 'rain treads' that drain water for a better grip. In a 2013 Newcastle University test, people with wrinkled fingers moved wet marbles 12% faster (no difference with dry ones). A 2014 study in Berlin found no grip advantage, so it's still debated. The wrinkles fade once you dry off.\nDid you know it was your nerves? Comment yes or no!\n\nSources (read 11 Dec 2026):\n- Newcastle University press release, 'Get a grip: why we get wrinkly fingers and toes' (Jan 2013; Kareklas, Nettle & Smulders, Biology Letters): https://www.ncl.ac.uk/press/articles/archive/2013/01/getagrip-whywegetwrinklyfingersandtoes.html\n- Smithsonian Magazine, 'Ask Smithsonian: Why Do We Get Prune Fingers?': https://www.smithsonianmag.com/smithsonian-institution/ask-smithsonian-why-do-we-get-prune-fingers-180956024/\n- The Conversation, 'Why do fingers get wrinkly after a long bath or swim? A biomedical engineer explains': https://theconversation.com/why-do-fingers-get-wrinkly-after-a-long-bath-or-swim-a-biomedical-engineer-explains-204726\n- NPR, 'Why Do Fingers Wrinkle When They Get Wet?': https://www.npr.org/sections/thetwo-way/2011/06/29/137506950/why-do-fingers-wrinkle-when-they-get-wet\n\nAnimation: original. Voiceover: AI-generated.\nFont: Poppins (OFL). No music.\n\n#science #didyouknow #humanbody #facts #scienceexplained #Shorts",
+  "tags": [
+   "why do fingers wrinkle",
+   "prune fingers",
+   "science facts",
+   "human body",
+   "nervous system",
+   "did you know",
+   "science explained"
+  ],
+  "idea": "Informative (Newcastle Univ + Smithsonian + The Conversation + NPR): not just soaking; 1930s: damaged nerves -> no wrinkles; nerves narrow blood vessels, fingertip loses volume, skin folds; rain-tread grip idea; 2013 Newcastle wet marbles 12% faster, dry no difference; 2014 Berlin study no advantage, still debated; fades when dry",
+  "sources": "Newcastle University press release Jan 2013 (Biology Letters); Smithsonian Ask Smithsonian; The Conversation; NPR (read 11 Dec 2026)",
+  "duration": 49.5
+ },
+ "clip121": {
+  "file": "clip121-en-trick-divisible-by-4.mp4",
+  "type": "trick",
+  "rank": 4,
+  "category_id": "27",
+  "renderer": "trick_anim.py",
+  "title": "Divisible by 4? Look at just 2 digits #Shorts",
+  "description": "Is a number divisible by 4? Only check the last two digits.\nWhy: 100 = 4 × 25, so every full hundred divides by 4.\n7316 → 16 ÷ 4 = 4 → YES\n5342 → 42 = 40 + 2 → NO\nThe twist: big last two digits? Halve them twice. 9876 → 76 → 38 → 19, a whole number → YES\nYour turn: is 3758 divisible by 4? Comment yes or no!\n\nEvery number in this video was checked by calculation.\n\nAnimation: original. Voiceover: AI-generated.\nFont: Poppins (OFL). No music.\n\n#mathtricks #mentalmath #maths #divisibilityrules #learnmaths #Shorts",
+  "tags": [
+   "math tricks",
+   "divisibility rule of 4",
+   "divisibility rules",
+   "mental math",
+   "maths trick",
+   "learn maths",
+   "quick maths"
+  ],
+  "idea": "Trick: divisibility by 4 = last two digits (7316 -> 16 yes; 5342 -> 42 no; twist 9876 -> 76 halve twice 38, 19 yes; why 100 = 4x25); your turn 3758 (no)",
+  "sources": null,
+  "duration": 50.2
+ },
+ "clip122": {
+  "file": "clip122-en-puzzle-two-coins-15.mp4",
+  "type": "puzzle",
+  "rank": 5,
+  "category_id": "24",
+  "renderer": "hindi_anim.py",
+  "title": "2 coins make Rs 15. One is NOT a Rs 10 coin. How? #Shorts",
+  "description": "Two coins add up to Rs 15, and one of them is not a Rs 10 coin. What are they?\nThink for 5 seconds before the answer!\nYour turn: how many times can you subtract 5 from 25? Comment your answer.\n\nOriginal wording of a classic puzzle.\n\nAnimation: original. Voiceover: AI-generated.\nFont: Poppins (OFL). No music.\n\n#puzzle #riddles #brainteaser #trickquestion #logicpuzzle #Shorts",
+  "tags": [
+   "puzzle",
+   "riddles",
+   "brain teaser",
+   "trick question",
+   "coin puzzle",
+   "logic puzzle",
+   "riddles with answers"
+  ],
+  "idea": "Puzzle: 2 coins = Rs 15, one is not a Rs 10 coin -> Rs 10 + Rs 5 (the 5 is the one that isn't a 10); trap: brain reads 'neither'; your turn: how many times can you subtract 5 from 25 (once)",
+  "sources": null,
+  "duration": 40.0
+ }
+}
