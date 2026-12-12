@@ -1,0 +1,110 @@
+{
+ "clip123": {
+  "type": "joke",
+  "rank": 1,
+  "category_id": "23",
+  "renderer": "hindi_anim.py",
+  "title": "Didi said 'just one more over'... 5 overs later 😂 #Shorts",
+  "description": "Chintu asks for 5 more minutes of his game. Didi says no, bedtime. Then she sits down for 'just one more over' of cricket... five overs later, Chintu has a new rule: one more level = one over. Test match rules.\nTag your 'one more over' friend!\n\nOriginal joke written for this channel.\n\nAnimation: original. Voiceover: AI-generated.\nFont: Poppins (OFL). No music.\n\n#jokes #funny #cricket #siblings #familyjokes #comedy #Shorts",
+  "tags": [
+   "jokes",
+   "funny",
+   "cricket jokes",
+   "one more over",
+   "siblings",
+   "family jokes",
+   "comedy"
+  ],
+  "idea": "Joke: Chintu wants 5 more minutes of game, Didi says bedtime; Didi watching cricket 'just one more over' x5; 'how long is one over?' 'six balls, quick'; Chintu: 'my game has overs too, 1 level = 1 over'; deal -> 'how long is a level?' '40 minutes. Test match rules.'",
+  "sources": null,
+  "file": "clip123-en-joke-one-more-over.mp4",
+  "duration": 44.9
+ },
+ "clip124": {
+  "type": "trick",
+  "rank": 2,
+  "category_id": "27",
+  "renderer": "trick_anim.py",
+  "title": "If today is Saturday, what day is it in 100 days? #Shorts",
+  "description": "A week repeats every 7 days, so throw away the full weeks and count only what's left.\n100 days: 98 = 14 weeks, 2 left -> Saturday + 2 = Monday\n50 days: 49 = 7 weeks, 1 left -> Sunday\nThe twist: 1000 days: 994 = 142 weeks, 6 left. 6 forward = 1 back -> Friday\nYour turn: if today is Saturday, what day is it in 30 days? Comment your answer!\n\nEvery number in this video was checked by calculation.\n\nAnimation: original. Voiceover: AI-generated.\nFont: Poppins (OFL). No music.\n\n#mathtricks #mentalmath #calendar #maths #brainhacks #Shorts",
+  "tags": [
+   "math tricks",
+   "mental math",
+   "day of the week trick",
+   "calendar trick",
+   "remainder",
+   "maths trick",
+   "quick maths"
+  ],
+  "idea": "Trick: day of the week in N days = remove full weeks (100 -> 98 = 14x7, 2 left, Sat -> Mon; 50 -> 49, 1 left -> Sun; twist 1000 -> 994 = 142x7, 6 left = 1 back -> Fri); your turn 30 days (Monday)",
+  "sources": null,
+  "file": "clip124-en-trick-day-in-100-days.mp4",
+  "duration": 58.9
+ },
+ "clip125": {
+  "type": "situation",
+  "rank": 3,
+  "category_id": "27",
+  "renderer": "hindi_anim.py",
+  "title": "UPI failed but money debited? The RBI T+1 rule #Shorts",
+  "description": "Paid by UPI, the app said failed, the receiver didn't get it, but the money left your account? Under RBI's rule for failed transactions, if your account is debited but the beneficiary is not credited, the amount must be auto-reversed by T+1 day (T = the day of the transaction). If the reversal is late, the bank pays you Rs 100 per day of delay, credited without you having to claim it.\nStill not back? Raise a complaint in your UPI app on that transaction. If it isn't resolved, escalate to the bank, then NPCI, then the RBI Ombudsman.\nThis rule is about failed transactions (not payments sent to the wrong person).\nSave this and share it with family!\n\nSources (read 12 Dec 2026):\n- RBI circular RBI/2019-20/67, 20 Sep 2019, 'Harmonisation of Turn Around Time (TAT) and customer compensation for failed transactions using authorised Payment Systems': https://www.rbi.org.in/scripts/FS_Notification.aspx?Id=11693\n- NPCI, UPI Dispute Redressal Mechanism: https://npci.org.in/what-we-do/upi/dispute-redressal-mechanism\nGeneral information, not legal or financial advice.\n\nAnimation: original. Voiceover: AI-generated.\nFont: Poppins (OFL). No music.\n\n#upi #upipayment #rbi #moneytips #digitalpayments #banking #Shorts",
+  "tags": [
+   "UPI failed",
+   "UPI money debited",
+   "RBI T+1 rule",
+   "failed transaction refund",
+   "UPI complaint",
+   "digital payments",
+   "banking tips"
+  ],
+  "idea": "Situation (RBI TAT circular 2019 + NPCI): UPI debited but beneficiary not credited -> auto reversal by T+1 (T = day paid; Monday -> Tuesday); late -> Rs 100/day compensation, automatic; not back -> complaint in app, then bank, NPCI, RBI Ombudsman",
+  "sources": [
+   "https://www.rbi.org.in/scripts/FS_Notification.aspx?Id=11693",
+   "https://npci.org.in/what-we-do/upi/dispute-redressal-mechanism"
+  ],
+  "file": "clip125-en-situation-upi-failed-debited.mp4",
+  "duration": 49.6
+ },
+ "clip126": {
+  "type": "trick",
+  "rank": 4,
+  "category_id": "27",
+  "renderer": "trick_anim.py",
+  "title": "Celsius to Fahrenheit in your head: double, minus 10%, +32 #Shorts",
+  "description": "Exact Celsius to Fahrenheit without a calculator: double it, take away 10%, add 32.\n25 C: 50 -> 45 -> 77 F\n30 C: 60 -> 54 -> 86 F\nThe twist (odd number): 37 C: 74 -> 66.6 -> 98.6 F\nWhy it works: x2 then -10% = x1.8, the exact formula F = C x 1.8 + 32.\nYour turn: 20 C = ? F. Comment your answer!\n\nEvery number in this video was checked by calculation.\n\nAnimation: original. Voiceover: AI-generated.\nFont: Poppins (OFL). No music.\n\n#mathtricks #mentalmath #celsius #fahrenheit #maths #Shorts",
+  "tags": [
+   "celsius to fahrenheit",
+   "math tricks",
+   "mental math",
+   "temperature conversion",
+   "maths trick",
+   "quick maths",
+   "learn maths"
+  ],
+  "idea": "Trick: C to F = double, minus 10%, plus 32 (40 -> 104 hook; 25 -> 50 -> 45 -> 77; 30 -> 60 -> 54 -> 86; twist 37 -> 74 -> 66.6 -> 98.6; why: x1.8 exact); your turn 20 C (68 F)",
+  "sources": null,
+  "file": "clip126-en-trick-celsius-to-fahrenheit.mp4",
+  "duration": 54.9
+ },
+ "clip127": {
+  "type": "puzzle",
+  "rank": 5,
+  "category_id": "24",
+  "renderer": "hindi_anim.py",
+  "title": "3 laddoos, eat one every 30 minutes. How long? #Shorts",
+  "description": "You get 3 laddoos and must eat one every half hour. How long until all three are gone? Most people say 90 minutes... but the first one is eaten right away: now, 30 min, 60 min. 3 laddoos, only 2 gaps = 60 minutes.\nYour turn: you cut a rope into 5 pieces. How many cuts? Comment your answer!\n\nPuzzle wording written for this channel; numbers checked by calculation.\n\nAnimation: original. Voiceover: AI-generated.\nFont: Poppins (OFL). No music.\n\n#puzzle #riddles #brainteaser #logicpuzzle #iqtest #Shorts",
+  "tags": [
+   "puzzle",
+   "riddle",
+   "brain teaser",
+   "logic puzzle",
+   "trick question",
+   "laddoo puzzle",
+   "maths puzzle"
+  ],
+  "idea": "Puzzle: 3 laddoos, one every 30 min -> 60 min (now, 30, 60; 3 items 2 gaps; trap 90); your turn: rope cut into 5 pieces, how many cuts (4)",
+  "sources": null,
+  "file": "clip127-en-puzzle-three-laddoos.mp4",
+  "duration": 42.6
+ }
+}
