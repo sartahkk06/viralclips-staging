@@ -18,7 +18,8 @@
   ],
   "idea": "Joke: winter 7 AM, Chintu under blanket in 'bear mode' (bears sleep all winter); Papa: bears don't eat all winter -> no aloo paratha, no cartoons; 3 seconds later uniform on; 'bear mode off, human mode on, extra butter'",
   "sources": null,
-  "duration": 42.4
+  "duration": 42.4,
+  "yt_id": "rxZNl6CBAaw"
  },
  "clip134": {
   "type": "trick",
@@ -27,7 +28,7 @@
   "renderer": "trick_anim.py",
   "file": "clip134-en-trick-last-digit-powers.mp4",
   "title": "Last digit of 2^100? Know it in 5 seconds #Shorts",
-  "description": "2^100 has 31 digits, but its last digit is easy: 6.\nLast digits of powers repeat in a cycle of 4:\n2: 2, 4, 8, 6\n3: 3, 9, 7, 1\n7: 7, 9, 3, 1\nDivide the power by 4 and use the remainder to pick from the cycle.\n2^10: 10 / 4 remainder 2 -> 2nd digit = 4 (2^10 = 1024)\n3^7: 7 / 4 remainder 3 -> 3rd digit = 7 (3^7 = 2187)\nThe twist: remainder 0 -> take the LAST digit of the cycle. 100 / 4 remainder 0 -> 2^100 ends in 6.\nYour turn: last digit of 7^50? Comment your answer!\n\nEvery number in this video was checked by calculation.\n\nAnimation: original. Voiceover: AI-generated.\nFont: Poppins (OFL). No music.\n\n#mathtricks #powers #mentalmath #maths #numbertricks #Shorts",
+  "description": "2^100 has 31 digits, but its last digit is easy: 6.\nLast digits of powers repeat in a cycle of 4:\n2: 2, 4, 8, 6\n3: 3, 9, 7, 1\n7: 7, 9, 3, 1\nDivide the power by 4 and use the remainder to pick from the cycle.\n2^10: 10 / 4 remainder 2 → 2nd digit = 4 (2^10 = 1024)\n3^7: 7 / 4 remainder 3 → 3rd digit = 7 (3^7 = 2187)\nThe twist: remainder 0 → take the LAST digit of the cycle. 100 / 4 remainder 0 → 2^100 ends in 6.\nYour turn: last digit of 7^50? Comment your answer!\n\nEvery number in this video was checked by calculation.\n\nAnimation: original. Voiceover: AI-generated.\nFont: Poppins (OFL). No music.\n\n#mathtricks #powers #mentalmath #maths #numbertricks #Shorts",
   "tags": [
    "math tricks",
    "last digit of powers",
@@ -39,7 +40,8 @@
   ],
   "idea": "Trick: last digit of powers cycles every 4 (2: 2486; 2^10 rem 2 -> 4 = 1024; 3^7 rem 3 -> 7 = 2187; twist rem 0 -> last in cycle: 2^100 -> 6); your turn 7^50 (9)",
   "sources": null,
-  "duration": 52.1
+  "duration": 52.1,
+  "yt_id": "BQ3az4vtf6M"
  },
  "clip135": {
   "type": "tips",
@@ -60,7 +62,8 @@
   ],
   "idea": "Tips (US CPSC + US Fire Administration + American Red Cross): room heater 3 ft (~1 m) from things that burn, also kids/pets; plug directly into wall, never extension cord/power strip; off when leaving room or sleeping, never unattended; flat hard surface, check cord, damaged -> don't use",
   "sources": "CPSC 23 Jan 2026; USFA portable heater flyer; American Red Cross 14 Jan 2026; read 14 Dec 2026",
-  "duration": 50.3
+  "duration": 50.3,
+  "yt_id": "raep4bTXnEA"
  },
  "clip136": {
   "type": "trick",
@@ -69,7 +72,7 @@
   "renderer": "trick_anim.py",
   "file": "clip136-en-trick-rule-of-72.mp4",
   "title": "When does your money double? Divide 72 by the rate #Shorts",
-  "description": "The rule of 72: years to double = 72 / yearly rate (with yearly compounding).\n8% -> 72 / 8 = 9 years. Check: Rs 1,00,000 x 1.08^9 = about Rs 1,99,900, almost exactly double.\n6% -> 72 / 6 = 12 years (1.06^12 = 2.01x).\nThe twist: it's a shortcut, not exact. It works best for rates around 6-10%. At 24% it says 3 years, but 1.24^3 is only about 1.9x.\nYour turn: 12% a year. Roughly how many years to double? Comment your answer!\n\nEvery number in this video was checked by calculation. Maths explainer, not financial advice.\n\nAnimation: original. Voiceover: AI-generated.\nFont: Poppins (OFL). No music.\n\n#mathtricks #ruleof72 #compoundinterest #moneymaths #mentalmath #Shorts",
+  "description": "The rule of 72: years to double = 72 / yearly rate (with yearly compounding).\n8% → 72 / 8 = 9 years. Check: Rs 1,00,000 x 1.08^9 = about Rs 1,99,900, almost exactly double.\n6% → 72 / 6 = 12 years (1.06^12 = 2.01x).\nThe twist: it's a shortcut, not exact. It works best for rates around 6-10%. At 24% it says 3 years, but 1.24^3 is only about 1.9x.\nYour turn: 12% a year. Roughly how many years to double? Comment your answer!\n\nEvery number in this video was checked by calculation. Maths explainer, not financial advice.\n\nAnimation: original. Voiceover: AI-generated.\nFont: Poppins (OFL). No music.\n\n#mathtricks #ruleof72 #compoundinterest #moneymaths #mentalmath #Shorts",
   "tags": [
    "rule of 72",
    "math tricks",
@@ -81,7 +84,8 @@
   ],
   "idea": "Trick: rule of 72 (8% -> 9 yrs, 1 lakh x 1.08^9 = ~1,99,900; 6% -> 12 yrs; twist approximation: 24% -> 3 yrs but 1.24^3 = 1.9x, best 6-10%); your turn 12% (6)",
   "sources": null,
-  "duration": 56.4
+  "duration": 56.4,
+  "yt_id": null
  },
  "clip137": {
   "type": "puzzle",
@@ -102,6 +106,7 @@
   ],
   "idea": "Puzzle: 200 m train, 300 m tunnel, 10 m/s -> 50 s (300+200 = 500 m; trap 30 s = only the engine out); your turn 100 m train past a pole at 10 m/s (10 s)",
   "sources": null,
-  "duration": 43.9
+  "duration": 43.9,
+  "yt_id": "rotUu3CqWfo"
  }
 }
