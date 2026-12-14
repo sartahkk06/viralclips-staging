@@ -1,0 +1,107 @@
+{
+ "clip133": {
+  "type": "joke",
+  "rank": 1,
+  "category_id": "23",
+  "renderer": "hindi_anim.py",
+  "file": "clip133-en-joke-bear-mode.mp4",
+  "title": "Winter morning: 'Papa, I'm in bear mode' #Shorts",
+  "description": "7 AM on a winter morning. Chintu won't leave his blanket: he's in 'bear mode', because bears sleep all winter. Papa agrees... bears also don't eat all winter, so no aloo paratha, and no cartoons. 3 seconds later: bear mode off, human mode on. Extra butter, please!\nTag the friend who goes into bear mode every winter!\n\nOriginal joke written for this channel.\n\nAnimation: original. Voiceover: AI-generated.\nFont: Poppins (OFL). No music.\n\n#jokes #funny #winter #wintermorning #comedy #family #Shorts",
+  "tags": [
+   "jokes",
+   "funny",
+   "winter morning",
+   "bear mode",
+   "family comedy",
+   "school morning",
+   "comedy"
+  ],
+  "idea": "Joke: winter 7 AM, Chintu under blanket in 'bear mode' (bears sleep all winter); Papa: bears don't eat all winter -> no aloo paratha, no cartoons; 3 seconds later uniform on; 'bear mode off, human mode on, extra butter'",
+  "sources": null,
+  "duration": 42.4
+ },
+ "clip134": {
+  "type": "trick",
+  "rank": 2,
+  "category_id": "27",
+  "renderer": "trick_anim.py",
+  "file": "clip134-en-trick-last-digit-powers.mp4",
+  "title": "Last digit of 2^100? Know it in 5 seconds #Shorts",
+  "description": "2^100 has 31 digits, but its last digit is easy: 6.\nLast digits of powers repeat in a cycle of 4:\n2: 2, 4, 8, 6\n3: 3, 9, 7, 1\n7: 7, 9, 3, 1\nDivide the power by 4 and use the remainder to pick from the cycle.\n2^10: 10 / 4 remainder 2 -> 2nd digit = 4 (2^10 = 1024)\n3^7: 7 / 4 remainder 3 -> 3rd digit = 7 (3^7 = 2187)\nThe twist: remainder 0 -> take the LAST digit of the cycle. 100 / 4 remainder 0 -> 2^100 ends in 6.\nYour turn: last digit of 7^50? Comment your answer!\n\nEvery number in this video was checked by calculation.\n\nAnimation: original. Voiceover: AI-generated.\nFont: Poppins (OFL). No music.\n\n#mathtricks #powers #mentalmath #maths #numbertricks #Shorts",
+  "tags": [
+   "math tricks",
+   "last digit of powers",
+   "exponents trick",
+   "mental math",
+   "maths trick",
+   "number cycles",
+   "quick maths"
+  ],
+  "idea": "Trick: last digit of powers cycles every 4 (2: 2486; 2^10 rem 2 -> 4 = 1024; 3^7 rem 3 -> 7 = 2187; twist rem 0 -> last in cycle: 2^100 -> 6); your turn 7^50 (9)",
+  "sources": null,
+  "duration": 52.1
+ },
+ "clip135": {
+  "type": "tips",
+  "rank": 3,
+  "category_id": "26",
+  "renderer": "hindi_anim.py",
+  "file": "clip135-en-tips-room-heater-safety.mp4",
+  "title": "Using a room heater? 4 safety rules to follow #Shorts",
+  "description": "Room heater safety, 4 rules:\n1. Keep it at least 3 feet (about 1 metre) from anything that can burn: curtains, bedding, sofas, clothes. Same 3 feet for kids and pets.\n2. Plug it directly into a wall socket, never into an extension cord or power strip.\n3. Turn it off when you leave the room or go to sleep. Never leave it running unattended.\n4. Put it on a flat, hard surface and check the cord; don't use a heater with a cracked or damaged cord.\nShare this with someone who uses a heater.\n\nSources (read 14 Dec 2026):\n- US Consumer Product Safety Commission, 'Keep Warm and Safe This Winter' (23 Jan 2026): https://www.cpsc.gov/Newsroom/News-Releases/2026/Keep-Warm-and-Safe-This-Winter-Tips-for-Using-Generators-Furnaces-and-Space-Heaters\n- US Fire Administration (FEMA), Portable Heater Fire Safety flyer: https://www.usfa.fema.gov/downloads/pdf/publications/portable_heater_fire_safety_flyer.pdf\n- American Red Cross, 'Red Cross urges safe home heating' (14 Jan 2026): https://redcross.org/about-us/news-and-events/news/Heat-Your-Home-Safely-during-Cold-Weather.html\n\nGeneral safety information, always follow your heater's manual.\n\nAnimation: original. Voiceover: AI-generated.\nFont: Poppins (OFL). No music.\n\n#roomheater #wintersafety #firesafety #safetytips #winter #lifehacks #Shorts",
+  "tags": [
+   "room heater safety",
+   "space heater",
+   "winter safety",
+   "fire safety",
+   "home safety tips",
+   "winter tips",
+   "heater tips"
+  ],
+  "idea": "Tips (US CPSC + US Fire Administration + American Red Cross): room heater 3 ft (~1 m) from things that burn, also kids/pets; plug directly into wall, never extension cord/power strip; off when leaving room or sleeping, never unattended; flat hard surface, check cord, damaged -> don't use",
+  "sources": "CPSC 23 Jan 2026; USFA portable heater flyer; American Red Cross 14 Jan 2026; read 14 Dec 2026",
+  "duration": 50.3
+ },
+ "clip136": {
+  "type": "trick",
+  "rank": 4,
+  "category_id": "27",
+  "renderer": "trick_anim.py",
+  "file": "clip136-en-trick-rule-of-72.mp4",
+  "title": "When does your money double? Divide 72 by the rate #Shorts",
+  "description": "The rule of 72: years to double = 72 / yearly rate (with yearly compounding).\n8% -> 72 / 8 = 9 years. Check: Rs 1,00,000 x 1.08^9 = about Rs 1,99,900, almost exactly double.\n6% -> 72 / 6 = 12 years (1.06^12 = 2.01x).\nThe twist: it's a shortcut, not exact. It works best for rates around 6-10%. At 24% it says 3 years, but 1.24^3 is only about 1.9x.\nYour turn: 12% a year. Roughly how many years to double? Comment your answer!\n\nEvery number in this video was checked by calculation. Maths explainer, not financial advice.\n\nAnimation: original. Voiceover: AI-generated.\nFont: Poppins (OFL). No music.\n\n#mathtricks #ruleof72 #compoundinterest #moneymaths #mentalmath #Shorts",
+  "tags": [
+   "rule of 72",
+   "math tricks",
+   "compound interest",
+   "money maths",
+   "doubling time",
+   "mental math",
+   "finance maths"
+  ],
+  "idea": "Trick: rule of 72 (8% -> 9 yrs, 1 lakh x 1.08^9 = ~1,99,900; 6% -> 12 yrs; twist approximation: 24% -> 3 yrs but 1.24^3 = 1.9x, best 6-10%); your turn 12% (6)",
+  "sources": null,
+  "duration": 56.4
+ },
+ "clip137": {
+  "type": "puzzle",
+  "rank": 5,
+  "category_id": "24",
+  "renderer": "hindi_anim.py",
+  "file": "clip137-en-puzzle-train-tunnel.mp4",
+  "title": "200 m train, 300 m tunnel, 10 m/s. How long to get out? #Shorts",
+  "description": "A 200 m train enters a 300 m tunnel at 10 m/s. How long until the whole train is out?\nAnswer: 50 seconds. The trap is 30: after 30 seconds only the engine is out, 200 m of train is still inside. The train must cover the tunnel plus its own length: 300 + 200 = 500 m, and 500 / 10 = 50 s.\nYour turn: a 100 m train passes a pole at 10 m/s. How long? Comment your answer!\n\nOriginal puzzle wording for this channel. Every number checked by calculation.\n\nAnimation: original. Voiceover: AI-generated.\nFont: Poppins (OFL). No music.\n\n#puzzle #mathpuzzle #trainpuzzle #brainteaser #riddles #logic #Shorts",
+  "tags": [
+   "train puzzle",
+   "math puzzle",
+   "brain teaser",
+   "logic puzzle",
+   "train tunnel",
+   "riddles",
+   "quiz"
+  ],
+  "idea": "Puzzle: 200 m train, 300 m tunnel, 10 m/s -> 50 s (300+200 = 500 m; trap 30 s = only the engine out); your turn 100 m train past a pole at 10 m/s (10 s)",
+  "sources": null,
+  "duration": 43.9
+ }
+}
