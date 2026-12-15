@@ -1,0 +1,112 @@
+{
+ "clip138": {
+  "type": "joke",
+  "rank": 1,
+  "category_id": "23",
+  "renderer": "hindi_anim.py",
+  "file": "clip138-en-joke-family-minutes.mp4",
+  "title": "In our family, '10 minutes' is not a unit of time #Shorts",
+  "description": "Road trip. 'Papa, how long?' 'Ten minutes.' Forty minutes later... still ten minutes. Sixty kilometres to go... ten minutes. Then Mummy tells Bua 'we're five minutes away' while she's still looking for her sunglasses.\nChintu does the family maths, and that evening the homework takes ten minutes too. Family minutes.\nHow long is 10 minutes in your family? Comment below!\n\nOriginal joke written for this channel.\n\nAnimation: original. Voiceover: AI-generated.\nFont: Poppins (OFL). No music.\n\n#jokes #funny #roadtrip #family #comedy #desifamily #Shorts",
+  "tags": [
+   "jokes",
+   "funny",
+   "road trip",
+   "family comedy",
+   "10 minutes",
+   "indian family",
+   "comedy"
+  ],
+  "idea": "Joke: road trip 'how long?' -> Papa '10 minutes' (after 40 min, at a 60 km board); Mummy tells Bua '5 minutes away' while finding sunglasses; Chintu: Papa's 10 min = 1 hour, Mummy's 5 min = 1 hour; evening homework '10 minutes, Papa. Family minutes.'",
+  "sources": null,
+  "duration": 45.7,
+  "yt_id": null
+ },
+ "clip139": {
+  "type": "trick",
+  "rank": 2,
+  "category_id": "27",
+  "renderer": "trick_anim.py",
+  "file": "clip139-en-trick-sum-1-to-100.mp4",
+  "title": "1 + 2 + 3 + ... + 100 = 5050. The 5-second pairing trick #Shorts",
+  "description": "Add every number from 1 to 100 in 5 seconds: 5050.\nPair the first and last: 1 + 100 = 101, 2 + 99 = 101, 3 + 98 = 101... every pair is the same.\n1 to 100: 50 pairs x 101 = 5050\n1 to 10: 5 pairs x 11 = 55\n1 to 50: 25 pairs x 51 = 1275\nThe twist: odd count? 1 to 9: 1+9, 2+8, 3+7, 4+6 = 4 pairs of 10 = 40, and the middle number 5 is left alone: 40 + 5 = 45.\nYour turn: add 1 to 20. Comment your answer!\n\nEvery number in this video was checked by calculation.\n\nAnimation: original. Voiceover: AI-generated.\nFont: Poppins (OFL). No music.\n\n#mathtricks #mentalmath #maths #numbertricks #quickmaths #Shorts",
+  "tags": [
+   "math tricks",
+   "sum of 1 to 100",
+   "5050",
+   "mental math",
+   "maths trick",
+   "adding numbers fast",
+   "quick maths"
+  ],
+  "idea": "Trick: sum 1..n by pairing first+last (1..100 = 50x101 = 5050; 1..10 = 5x11 = 55; 1..50 = 25x51 = 1275; twist odd count 1..9 = 4x10 + middle 5 = 45); your turn 1..20 (210)",
+  "sources": null,
+  "duration": 51.6,
+  "yt_id": null
+ },
+ "clip140": {
+  "type": "informative",
+  "rank": 3,
+  "category_id": "27",
+  "renderer": "hindi_anim.py",
+  "file": "clip140-en-informative-runny-nose-cold.mp4",
+  "title": "Cold air, runny nose, but you're not sick. Why? #Shorts",
+  "description": "Step outside on a cold morning and your nose starts running, even when you're not sick. Why?\nYour nose warms the air and adds moisture before it goes to your lungs.\nReason 1: cold, dry air irritates the nasal lining, so the nose makes extra fluid to keep itself moist.\nReason 2: the air inside your nose is warm (about 96 F / 35 C). When it meets cold air, the moisture condenses into water drops.\nThat's why this drip is thin and clear, not like the mucus of a cold. It's sometimes called 'skier's nose'.\nTip: a scarf over your nose and mouth lets the air warm up first. It usually stops once you're warm again. If a runny nose lasts more than 10 days, or comes with a high fever, see a doctor.\nDoes your nose run every winter morning? Comment below!\n\nSources (read 15 Dec 2026):\n- Smithsonian Magazine, 'Ask Smithsonian: Why Does My Nose Run When It's Cold?' (21 Mar 2016): https://www.smithsonianmag.com/smithsonian-institution/ask-smithsonian-why-does-my-nose-run-when-its-cold-180958383/\n- Northwestern Medicine HealthBeat, 'Why Does Cold Weather Make Your Nose Run?' (updated Dec 2025): https://www.nm.org/healthbeat/healthy-tips/why-does-the-cold-weather-make-my-nose-run\n\nGeneral information, not medical advice.\n\nAnimation: original. Voiceover: AI-generated.\nFont: Poppins (OFL). No music.\n\n#science #winter #runnynose #howthingswork #didyouknow #facts #Shorts",
+  "tags": [
+   "why does my nose run in the cold",
+   "runny nose",
+   "skier's nose",
+   "winter science",
+   "how the body works",
+   "science facts",
+   "winter"
+  ],
+  "idea": "Informative (Smithsonian + Northwestern Medicine): nose warms and humidifies air; cold dry air irritates lining -> extra fluid; warm moist air in nose (~96 F/35 C) condenses in cold; thin clear drip, not a cold ('skier's nose'); scarf helps, stops when warm",
+  "sources": "Smithsonian 21 Mar 2016; Northwestern Medicine HealthBeat (updated Dec 2025); read 15 Dec 2026",
+  "duration": 53.0,
+  "yt_id": null
+ },
+ "clip141": {
+  "type": "trick",
+  "rank": 4,
+  "category_id": "27",
+  "renderer": "trick_anim.py",
+  "file": "clip141-en-trick-quick-average.mp4",
+  "title": "Average of 87, 92, 78, 95? Find it without adding #Shorts",
+  "description": "Find an average fast: pick a round guess, write each number's gap from it, average the gaps and fix the guess.\n72, 75, 78, 71 -> guess 70, gaps +2 +5 +8 +1 = 16, 16 / 4 = 4 -> 74\n46, 52, 49, 57, 51 -> guess 50, gaps -4 +2 -1 +7 +1 = 5, 5 / 5 = 1 -> 51\nThe twist: gaps can be negative. 87, 92, 78, 95 -> guess 90, gaps -3 +2 -12 +5 = -8, -8 / 4 = -2 -> 88\nYour turn: 83, 79, 88, 76, 84. What's the average? Comment your answer!\n\nEvery number in this video was checked by calculation.\n\nAnimation: original. Voiceover: AI-generated.\nFont: Poppins (OFL). No music.\n\n#mathtricks #average #mentalmath #maths #studytips #Shorts",
+  "tags": [
+   "math tricks",
+   "average trick",
+   "how to find average fast",
+   "mental math",
+   "maths trick",
+   "exam marks average",
+   "quick maths"
+  ],
+  "idea": "Trick: average = round guess + average of gaps (72,75,78,71 guess 70 gaps 16 -> 74; 46,52,49,57,51 guess 50 gaps 5 -> 51; twist negative 87,92,78,95 guess 90 gaps -8 -> 88); your turn 83,79,88,76,84 (82)",
+  "sources": null,
+  "duration": 57.8,
+  "yt_id": null
+ },
+ "clip142": {
+  "type": "puzzle",
+  "rank": 5,
+  "category_id": "24",
+  "renderer": "hindi_anim.py",
+  "file": "clip142-en-puzzle-divide-by-half.mp4",
+  "title": "Divide 30 by half and add 10. Most people say 25 #Shorts",
+  "description": "Divide 30 by half and add 10. Is it 25, 40, 50 or 70?\nAnswer: 70.\nThe trap: 25 is dividing 30 by 2 (cutting it in half). Dividing BY half asks how many halves fit in 30: 60. Then 60 + 10 = 70.\nYour turn: you have 3 apples and you take away 2. How many do YOU have? Comment your answer!\n\nPuzzle wording written for this channel. Every number checked by calculation.\n\nAnimation: original. Voiceover: AI-generated.\nFont: Poppins (OFL). No music.\n\n#puzzle #riddle #brainteaser #maths #trickquestion #Shorts",
+  "tags": [
+   "puzzle",
+   "riddle",
+   "brain teaser",
+   "divide by half",
+   "trick question",
+   "maths puzzle",
+   "quiz"
+  ],
+  "idea": "Puzzle: divide 30 by half and add 10 -> 70 (30 / 0.5 = 60, +10; trap 25 = dividing by 2); your turn: 3 apples, take away 2, how many do you have (2)",
+  "sources": null,
+  "duration": 42.2,
+  "yt_id": null
+ }
+}

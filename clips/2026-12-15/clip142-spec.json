@@ -1,0 +1,9 @@
+{"lang": "en", "palette": "orange", "scenes": [
+{"hi": "Quick one. Divide thirty by half, and add ten. What do you get?", "cap": "Divide *30* *by* *half*, and add *10*. What do you get?", "head": "QUICK PUZZLE", "sub": "30 / HALF + 10 = ?", "v": {"type": "icon", "name": "brain", "text": "NO CALCULATOR"}},
+{"hi": "Is it twenty five, forty, fifty, or seventy?", "cap": "*25*, *40*, *50* or *70*?", "head": "30 / HALF + 10", "v": {"type": "options", "items": ["A) 25", "B) 40", "C) 50", "D) 70"], "answer": 3, "reveal": false}},
+{"hi": "Five seconds. Think!", "cap": "*5* *seconds*. Think!", "sil": 4, "head": "30 / HALF + 10", "v": {"type": "timer", "secs": 5}},
+{"hi": "The answer is D. Seventy.", "cap": "Answer: *D)* *70*!", "head": "30 / HALF + 10", "v": {"type": "options", "items": ["A) 25", "B) 40", "C) 50", "D) 70"], "answer": 3, "reveal": true}},
+{"hi": "Most people say twenty five. But that's dividing thirty by two, which means cutting it in half. Dividing by half is different.", "cap": "*25*? That's dividing by *2*. Dividing *by* *half* is *different*!", "head": "THE TRAP", "v": {"type": "compare", "left": {"title": "BY 2", "items": ["30 / 2 = 15", "+10 = 25"]}, "right": {"title": "BY HALF", "items": ["30 / 0.5 = 60", "+10 = 70"]}}},
+{"hi": "Dividing by half asks, how many halves fit in thirty? Each whole has two halves, so sixty. Sixty plus ten is seventy.", "cap": "How many *halves* fit in *30*? *60*. *60* *+* *10* = *70*.", "head": "HALVES IN 30", "v": {"type": "list", "items": ["1 WHOLE = 2 HALVES", "30 WHOLES = 60 HALVES", "60 + 10 = 70"], "icons": ["check", "check", "star"]}},
+{"hi": "Your turn. You have three apples, and you take away two. How many do you have? Comment your answer, and follow for more.", "cap": "Your turn: *3* *apples*, you *take* *away* *2*. How many do *you* have? *Comment!*", "v": {"type": "host", "face": "laugh", "wave": true, "shirt": "orange", "say": "HOW MANY APPLES?"}}
+]}
