@@ -19,7 +19,7 @@
   "idea": "Joke: road trip 'how long?' -> Papa '10 minutes' (after 40 min, at a 60 km board); Mummy tells Bua '5 minutes away' while finding sunglasses; Chintu: Papa's 10 min = 1 hour, Mummy's 5 min = 1 hour; evening homework '10 minutes, Papa. Family minutes.'",
   "sources": null,
   "duration": 45.7,
-  "yt_id": null
+  "yt_id": "3QQF5X3A6Ss"
  },
  "clip139": {
   "type": "trick",
@@ -41,7 +41,7 @@
   "idea": "Trick: sum 1..n by pairing first+last (1..100 = 50x101 = 5050; 1..10 = 5x11 = 55; 1..50 = 25x51 = 1275; twist odd count 1..9 = 4x10 + middle 5 = 45); your turn 1..20 (210)",
   "sources": null,
   "duration": 51.6,
-  "yt_id": null
+  "yt_id": "WRXUYSqXTRs"
  },
  "clip140": {
   "type": "informative",
@@ -63,7 +63,7 @@
   "idea": "Informative (Smithsonian + Northwestern Medicine): nose warms and humidifies air; cold dry air irritates lining -> extra fluid; warm moist air in nose (~96 F/35 C) condenses in cold; thin clear drip, not a cold ('skier's nose'); scarf helps, stops when warm",
   "sources": "Smithsonian 21 Mar 2016; Northwestern Medicine HealthBeat (updated Dec 2025); read 15 Dec 2026",
   "duration": 53.0,
-  "yt_id": null
+  "yt_id": "EY7_zVbrbp8"
  },
  "clip141": {
   "type": "trick",
@@ -72,7 +72,7 @@
   "renderer": "trick_anim.py",
   "file": "clip141-en-trick-quick-average.mp4",
   "title": "Average of 87, 92, 78, 95? Find it without adding #Shorts",
-  "description": "Find an average fast: pick a round guess, write each number's gap from it, average the gaps and fix the guess.\n72, 75, 78, 71 -> guess 70, gaps +2 +5 +8 +1 = 16, 16 / 4 = 4 -> 74\n46, 52, 49, 57, 51 -> guess 50, gaps -4 +2 -1 +7 +1 = 5, 5 / 5 = 1 -> 51\nThe twist: gaps can be negative. 87, 92, 78, 95 -> guess 90, gaps -3 +2 -12 +5 = -8, -8 / 4 = -2 -> 88\nYour turn: 83, 79, 88, 76, 84. What's the average? Comment your answer!\n\nEvery number in this video was checked by calculation.\n\nAnimation: original. Voiceover: AI-generated.\nFont: Poppins (OFL). No music.\n\n#mathtricks #average #mentalmath #maths #studytips #Shorts",
+  "description": "Find an average fast: pick a round guess, write each number's gap from it, average the gaps and fix the guess.\n72, 75, 78, 71 \u2192 guess 70, gaps +2 +5 +8 +1 = 16, 16 / 4 = 4 \u2192 74\n46, 52, 49, 57, 51 \u2192 guess 50, gaps -4 +2 -1 +7 +1 = 5, 5 / 5 = 1 \u2192 51\nThe twist: gaps can be negative. 87, 92, 78, 95 \u2192 guess 90, gaps -3 +2 -12 +5 = -8, -8 / 4 = -2 \u2192 88\nYour turn: 83, 79, 88, 76, 84. What's the average? Comment your answer!\n\nEvery number in this video was checked by calculation.\n\nAnimation: original. Voiceover: AI-generated.\nFont: Poppins (OFL). No music.\n\n#mathtricks #average #mentalmath #maths #studytips #Shorts",
   "tags": [
    "math tricks",
    "average trick",
@@ -85,7 +85,7 @@
   "idea": "Trick: average = round guess + average of gaps (72,75,78,71 guess 70 gaps 16 -> 74; 46,52,49,57,51 guess 50 gaps 5 -> 51; twist negative 87,92,78,95 guess 90 gaps -8 -> 88); your turn 83,79,88,76,84 (82)",
   "sources": null,
   "duration": 57.8,
-  "yt_id": null
+  "yt_id": "OHxe2duC4fk"
  },
  "clip142": {
   "type": "puzzle",
