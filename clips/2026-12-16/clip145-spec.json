@@ -1,0 +1,111 @@
+{
+"lang": "en",
+"palette": "green",
+"scenes": [
+{
+"hi": "Five tailors stitch five shirts in five days. How many days will ten tailors take, to stitch ten shirts?",
+"cap": "*5* tailors, *5* shirts, *5* days. *10* tailors, *10* shirts?",
+"head": "5 TAILORS, 5 SHIRTS",
+"sub": "5 DAYS",
+"v": {
+"type": "host",
+"badge": "PUZZLE",
+"wave": true,
+"shirt": "teal"
+}
+},
+{
+"hi": "Here are your options. Five days, ten days, two and a half days, or one day.",
+"cap": "Pick one: *5*, *10*, *2.5* or *1* day?",
+"head": "10 TAILORS, 10 SHIRTS",
+"v": {
+"type": "options",
+"items": [
+"A) 5 DAYS",
+"B) 10 DAYS",
+"C) 2.5 DAYS",
+"D) 1 DAY"
+],
+"answer": 0,
+"reveal": false
+}
+},
+{
+"hi": "You have five seconds. Go!",
+"cap": "*5* *seconds*. Go!",
+"sil": 4,
+"v": {
+"type": "timer",
+"secs": 5
+}
+},
+{
+"hi": "The answer is A. Five days.",
+"cap": "Answer: *A*, *5* *days*.",
+"head": "ANSWER",
+"v": {
+"type": "options",
+"items": [
+"A) 5 DAYS",
+"B) 10 DAYS",
+"C) 2.5 DAYS",
+"D) 1 DAY"
+],
+"answer": 0,
+"reveal": true
+}
+},
+{
+"hi": "Five tailors, five shirts, five days, means each tailor stitches one shirt in five days. So ten tailors stitch ten shirts, in the same five days.",
+"cap": "*1* tailor = *1* shirt in *5* days. *10* tailors = *10* shirts in *5* days.",
+"head": "WHY?",
+"v": {
+"type": "list",
+"items": [
+"1 TAILOR = 1 SHIRT IN 5 DAYS",
+"10 TAILORS = 10 SHIRTS",
+"SAME 5 DAYS"
+],
+"icons": [
+"check",
+"check",
+"clock"
+]
+}
+},
+{
+"hi": "Ten feels right because all the numbers doubled. But more tailors work at the same time. They make more shirts, not more days.",
+"cap": "More tailors = *more* *shirts* at the same time, *not* *more* *days*.",
+"head": "THE TRAP",
+"v": {
+"type": "compare",
+"left": {
+"title": "TRAP",
+"items": [
+"10 DAYS",
+"NUMBERS DOUBLED"
+]
+},
+"right": {
+"title": "ANSWER",
+"items": [
+"5 DAYS",
+"WORK IN PARALLEL"
+]
+}
+}
+},
+{
+"hi": "Your turn. Three cats catch three mice in three minutes. How many cats are needed to catch a hundred mice, in a hundred minutes? Comment your answer!",
+"cap": "*3* cats, *3* mice, *3* min. Cats for *100* mice in *100* min?",
+"head": "YOUR TURN",
+"v": {
+"type": "host",
+"face": "smile",
+"wave": true,
+"shirt": "teal",
+"say": "HOW MANY CATS?"
+}
+}
+]
+}

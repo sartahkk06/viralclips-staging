@@ -1,0 +1,359 @@
+{
+"lang": "en",
+"brand": "MATH TRICKS",
+"theme": "ember",
+"scenes": [
+{
+"tag": "KM TO MILES",
+"vo": "Sixty miles is about ninety seven kilometres. Two seconds, with one list of numbers.",
+"els": [
+{
+"t": "big",
+"text": "60",
+"op": "miles",
+"size": 220
+},
+{
+"t": "result",
+"parts": [
+[
+"= ~97 km",
+"yellow"
+]
+],
+"size": 150
+},
+{
+"t": "cross",
+"text": "Calculator"
+}
+]
+},
+{
+"tag": "THE LIST",
+"vo": "Start with one and two, and keep adding the last two. One, two, three, five, eight, thirteen, twenty one, thirty four, fifty five, eighty nine.",
+"els": [
+{
+"t": "line",
+"parts": [
+[
+"1  2  3  5  8",
+"yellow"
+]
+],
+"size": 100
+},
+{
+"t": "line",
+"parts": [
+[
+"13  21  34  55  89",
+"cyan"
+]
+],
+"size": 100
+},
+{
+"t": "gap",
+"h": 30
+},
+{
+"t": "chip",
+"text": "ADD THE LAST TWO",
+"color": "pink"
+}
+]
+},
+{
+"tag": "WHY IT WORKS",
+"vo": "Each number is about one point six times the one before. And one mile is one point six oh nine kilometres.",
+"els": [
+{
+"t": "line",
+"parts": [
+[
+"8 / 5 = ",
+"white"
+],
+[
+"1.6",
+"yellow"
+]
+],
+"size": 90
+},
+{
+"t": "line",
+"parts": [
+[
+"89 / 55 = ",
+"white"
+],
+[
+"1.62",
+"yellow"
+]
+],
+"size": 90
+},
+{
+"t": "gap",
+"h": 20
+},
+{
+"t": "chip",
+"text": "1 MILE = 1.609 KM",
+"color": "cyan"
+}
+]
+},
+{
+"tag": "EXAMPLE 1 - SLOW",
+"vo": "Five miles? Take the next number in the list. Eight kilometres. Exact, eight point oh five.",
+"els": [
+{
+"t": "line",
+"parts": [
+[
+"3  ",
+"grey"
+],
+[
+"5",
+"yellow"
+],
+[
+"  8",
+"cyan"
+],
+[
+"  13",
+"grey"
+]
+],
+"size": 110
+},
+{
+"t": "gap",
+"h": 30
+},
+{
+"t": "boxes",
+"boxes": [
+{
+"label": "MILES",
+"value": "5",
+"color": "yellow"
+},
+{
+"label": "KM",
+"value": "8",
+"color": "cyan"
+}
+]
+},
+{
+"t": "line",
+"parts": [
+[
+"EXACT: ",
+"grey"
+],
+[
+"8.05 km",
+"green"
+]
+],
+"size": 70
+}
+]
+},
+{
+"tag": "EXAMPLE 2 - FASTER",
+"vo": "Faster. Twenty one miles, thirty four kilometres. Other way? Fifty five kilometres, step back, thirty four miles.",
+"els": [
+{
+"t": "line",
+"parts": [
+[
+"21 mi",
+"yellow"
+],
+[
+"  ->  ",
+"grey"
+],
+[
+"34 km",
+"cyan"
+]
+],
+"size": 100
+},
+{
+"t": "gap",
+"h": 30
+},
+{
+"t": "line",
+"parts": [
+[
+"55 km",
+"cyan"
+],
+[
+"  ->  ",
+"grey"
+],
+[
+"34 mi",
+"yellow"
+]
+],
+"size": 100
+},
+{
+"t": "gap",
+"h": 20
+},
+{
+"t": "chip",
+"text": "KM TO MILES = STEP BACK",
+"color": "pink"
+}
+]
+},
+{
+"tag": "THE TWIST",
+"vo": "The twist. One hundred kilometres isn't in the list. Break it up. Eighty nine, plus eight, plus three.",
+"els": [
+{
+"t": "big",
+"text": "100",
+"op": "km",
+"size": 220
+},
+{
+"t": "gap",
+"h": 20
+},
+{
+"t": "line",
+"parts": [
+[
+"89",
+"yellow"
+],
+[
+" + ",
+"grey"
+],
+[
+"8",
+"cyan"
+],
+[
+" + ",
+"grey"
+],
+[
+"3",
+"pink"
+]
+],
+"size": 110
+}
+]
+},
+{
+"tag": "THE TWIST",
+"vo": "Step each one back. Fifty five, plus five, plus two. Sixty two miles. Exact, sixty two point one four.",
+"els": [
+{
+"t": "big",
+"text": "100",
+"op": "km",
+"size": 220,
+"keep": 1
+},
+{
+"t": "gap",
+"h": 20
+},
+{
+"t": "line",
+"parts": [
+[
+"55",
+"yellow"
+],
+[
+" + ",
+"grey"
+],
+[
+"5",
+"cyan"
+],
+[
+" + ",
+"grey"
+],
+[
+"2",
+"pink"
+]
+],
+"size": 110
+},
+{
+"t": "result",
+"parts": [
+[
+"62 miles",
+"green"
+]
+],
+"size": 150
+},
+{
+"t": "line",
+"parts": [
+[
+"EXACT: 62.14",
+"grey"
+]
+],
+"size": 65
+}
+]
+},
+{
+"tag": "YOUR TURN",
+"vo": "Your turn. Thirteen miles is how many kilometres? Comment below!",
+"sil": 1.0,
+"els": [
+{
+"t": "gap",
+"h": 120
+},
+{
+"t": "big",
+"text": "13",
+"op": "miles",
+"size": 240
+},
+{
+"t": "result",
+"parts": [
+[
+"= ? km",
+"pink"
+]
+],
+"size": 200
+}
+]
+}
+]
+}

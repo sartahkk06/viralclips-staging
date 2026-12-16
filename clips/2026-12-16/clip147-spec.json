@@ -1,0 +1,117 @@
+{
+"lang": "en",
+"palette": "blue",
+"scenes": [
+{
+"hi": "Phone lost or stolen? Here's how to block it, so it can't be used on any network in India.",
+"cap": "Phone *lost* or *stolen*? *Block* it on every network in India.",
+"head": "PHONE STOLEN?",
+"v": {
+"type": "icon",
+"name": "phone",
+"text": "BLOCK IT IN 4 STEPS"
+}
+},
+{
+"hi": "Step one. File a police complaint, and keep a copy of it.",
+"cap": "Step *1*: file a *police* *complaint*, keep a *copy*.",
+"head": "STEP 1",
+"v": {
+"type": "chars",
+"people": [
+{
+"role": "man",
+"shirt": "red",
+"label": "YOU",
+"face": "sad",
+"say": "MY PHONE IS GONE!"
+},
+{
+"role": "teacher",
+"shirt": "blue",
+"label": "POLICE",
+"face": "smile",
+"say": "HERE'S YOUR COPY."
+}
+]
+}
+},
+{
+"hi": "Step two. Get a duplicate SIM for your number from your telecom operator. You need it, because the OTP comes to that number.",
+"cap": "Step *2*: get a *duplicate* *SIM*. The *OTP* comes to that number.",
+"head": "STEP 2",
+"v": {
+"type": "icon",
+"name": "phone",
+"text": "DUPLICATE SIM = OTP"
+}
+},
+{
+"hi": "Step three. Go to sanchar saathi dot gov dot in, or the Sanchar Saathi app, and fill the block lost or stolen mobile form. Keep the police report copy and an ID proof ready.",
+"cap": "Step *3*: *sancharsaathi.gov.in* or the app. Keep *police* *report* + *ID* ready.",
+"head": "STEP 3",
+"sub": "SANCHARSAATHI.GOV.IN",
+"v": {
+"type": "list",
+"items": [
+"POLICE REPORT COPY",
+"ID PROOF",
+"PURCHASE BILL (OPTIONAL)"
+],
+"icons": [
+"check",
+"check",
+"star"
+]
+}
+},
+{
+"hi": "Step four. You get a request ID. Save it. You need it to check the status, and to unblock later.",
+"cap": "Step *4*: *save* your *request* *ID*.",
+"head": "STEP 4",
+"v": {
+"type": "icon",
+"name": "lock",
+"text": "SAVE THE REQUEST ID"
+}
+},
+{
+"hi": "The portal says the phone gets blocked on every network in India within twenty four hours. And if someone uses it, a trace report goes to the police.",
+"cap": "Blocked on *all* networks within *24* *hours*. Use it? *Police* get a *trace*.",
+"head": "WHAT HAPPENS",
+"v": {
+"type": "icon",
+"name": "clock",
+"time": "12:00",
+"text": "BLOCKED WITHIN 24 HOURS"
+}
+},
+{
+"hi": "Got your phone back? Tell the police first. Then unblock it on the same portal, with your request ID.",
+"cap": "Found it? Tell the *police*, then *unblock* with your *request* *ID*.",
+"head": "FOUND IT?",
+"v": {
+"type": "list",
+"items": [
+"1. TELL THE POLICE",
+"2. UNBLOCK WITH REQUEST ID"
+],
+"icons": [
+"check",
+"check"
+]
+}
+},
+{
+"hi": "Save this, and send it to that one friend who always loses their phone. Follow for more.",
+"cap": "*Save* this. Send it to the friend who *always* *loses* their phone!",
+"v": {
+"type": "host",
+"face": "smile",
+"wave": true,
+"shirt": "blue",
+"say": "SAVE THIS!"
+}
+}
+]
+}
