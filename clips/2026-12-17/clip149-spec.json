@@ -1,0 +1,387 @@
+{
+ "lang": "en",
+ "brand": "MATH TRICKS",
+ "theme": "ember",
+ "scenes": [
+  {
+   "tag": "3-SECOND TRICK",
+   "vo": "Twenty three times forty one? Nine hundred forty three. No calculator.",
+   "els": [
+    {
+     "t": "big",
+     "text": "23",
+     "op": "x 41",
+     "size": 220
+    },
+    {
+     "t": "result",
+     "parts": [
+      [
+       "= ",
+       "yellow"
+      ],
+      [
+       "943",
+       "yellow"
+      ]
+     ],
+     "size": 170
+    },
+    {
+     "t": "cross",
+     "text": "Calculator"
+    }
+   ]
+  },
+  {
+   "tag": "THE IDEA",
+   "vo": "Three boxes. Left, tens times tens. Middle, cross and add. Right, units times units.",
+   "els": [
+    {
+     "t": "big",
+     "text": "AB",
+     "op": "x CD",
+     "size": 180
+    },
+    {
+     "t": "gap",
+     "h": 30
+    },
+    {
+     "t": "line",
+     "parts": [
+      [
+       "AxC",
+       "yellow"
+      ],
+      [
+       "  |  ",
+       "grey"
+      ],
+      [
+       "AxD + BxC",
+       "pink"
+      ],
+      [
+       "  |  ",
+       "grey"
+      ],
+      [
+       "BxD",
+       "cyan"
+      ]
+     ],
+     "size": 70
+    },
+    {
+     "t": "gap",
+     "h": 30
+    },
+    {
+     "t": "chip",
+     "text": "LEFT  |  MIDDLE = CROSS AND ADD  |  RIGHT",
+     "color": "pink"
+    }
+   ]
+  },
+  {
+   "tag": "EXAMPLE 1 - SLOW",
+   "vo": "Twenty one times thirteen. Left, two times one, two. Right, one times three, three.",
+   "els": [
+    {
+     "t": "big",
+     "text": "21",
+     "op": "x 13",
+     "size": 200,
+     "keep": 1
+    },
+    {
+     "t": "gap",
+     "h": 30
+    },
+    {
+     "t": "boxes",
+     "boxes": [
+      {
+       "label": "2 x 1",
+       "value": "2",
+       "color": "yellow"
+      },
+      {
+       "label": "CROSS",
+       "value": "",
+       "color": "pink"
+      },
+      {
+       "label": "1 x 3",
+       "value": "3",
+       "color": "cyan"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "tag": "EXAMPLE 1 - SLOW",
+   "vo": "Middle, cross and add. Two times three, plus one times one. Seven. Two seventy three.",
+   "els": [
+    {
+     "t": "big",
+     "text": "21",
+     "op": "x 13",
+     "size": 200,
+     "keep": 1
+    },
+    {
+     "t": "gap",
+     "h": 30
+    },
+    {
+     "t": "boxes",
+     "keep": 1,
+     "boxes": [
+      {
+       "label": "2 x 1",
+       "value": "2",
+       "color": "yellow"
+      },
+      {
+       "label": "CROSS",
+       "value": "7",
+       "color": "pink"
+      },
+      {
+       "label": "1 x 3",
+       "value": "3",
+       "color": "cyan"
+      }
+     ]
+    },
+    {
+     "t": "line",
+     "parts": [
+      [
+       "2x3 + 1x1 = ",
+       "white"
+      ],
+      [
+       "7",
+       "pink"
+      ]
+     ],
+     "size": 80
+    },
+    {
+     "t": "result",
+     "parts": [
+      [
+       "2",
+       "yellow"
+      ],
+      [
+       "7",
+       "pink"
+      ],
+      [
+       "3",
+       "cyan"
+      ]
+     ],
+     "size": 180
+    }
+   ]
+  },
+  {
+   "tag": "EXAMPLE 2 - FASTER",
+   "vo": "Faster. Thirty two times twenty one. Six. Three plus four, seven. Two. Six seventy two.",
+   "els": [
+    {
+     "t": "big",
+     "text": "32",
+     "op": "x 21",
+     "size": 200
+    },
+    {
+     "t": "gap",
+     "h": 30
+    },
+    {
+     "t": "boxes",
+     "boxes": [
+      {
+       "label": "3 x 2",
+       "value": "6",
+       "color": "yellow"
+      },
+      {
+       "label": "3 + 4",
+       "value": "7",
+       "color": "pink"
+      },
+      {
+       "label": "2 x 1",
+       "value": "2",
+       "color": "cyan"
+      }
+     ]
+    },
+    {
+     "t": "result",
+     "parts": [
+      [
+       "6",
+       "yellow"
+      ],
+      [
+       "7",
+       "pink"
+      ],
+      [
+       "2",
+       "cyan"
+      ]
+     ],
+     "size": 180
+    }
+   ]
+  },
+  {
+   "tag": "THE TWIST",
+   "vo": "Now twenty three times forty one. Left eight, right three. Cross, two plus twelve, fourteen. Two digits!",
+   "els": [
+    {
+     "t": "big",
+     "text": "23",
+     "op": "x 41",
+     "size": 200,
+     "keep": 1
+    },
+    {
+     "t": "gap",
+     "h": 30
+    },
+    {
+     "t": "boxes",
+     "boxes": [
+      {
+       "label": "2 x 4",
+       "value": "8",
+       "color": "yellow"
+      },
+      {
+       "label": "2 + 12",
+       "value": "14",
+       "color": "pink"
+      },
+      {
+       "label": "3 x 1",
+       "value": "3",
+       "color": "cyan"
+      }
+     ]
+    },
+    {
+     "t": "rule",
+     "text": "ONLY 1 DIGIT PER BOX"
+    }
+   ]
+  },
+  {
+   "tag": "THE TWIST",
+   "vo": "Keep the four, carry the one. Eight plus one, nine. Nine hundred forty three.",
+   "els": [
+    {
+     "t": "big",
+     "text": "23",
+     "op": "x 41",
+     "size": 200,
+     "keep": 1
+    },
+    {
+     "t": "gap",
+     "h": 30
+    },
+    {
+     "t": "boxes",
+     "keep": 1,
+     "boxes": [
+      {
+       "label": "8 + 1",
+       "value": "9",
+       "color": "yellow"
+      },
+      {
+       "label": "KEEP",
+       "value": "4",
+       "color": "pink"
+      },
+      {
+       "label": "3 x 1",
+       "value": "3",
+       "color": "cyan"
+      }
+     ]
+    },
+    {
+     "t": "line",
+     "parts": [
+      [
+       "CARRY 1:  ",
+       "pink"
+      ],
+      [
+       "8 + 1 = 9",
+       "yellow"
+      ]
+     ],
+     "size": 70
+    },
+    {
+     "t": "result",
+     "parts": [
+      [
+       "9",
+       "yellow"
+      ],
+      [
+       "4",
+       "pink"
+      ],
+      [
+       "3",
+       "cyan"
+      ]
+     ],
+     "size": 180
+    }
+   ]
+  },
+  {
+   "tag": "YOUR TURN",
+   "vo": "Your turn. Thirty four times twelve. Watch the middle box! Comment your answer, and follow for more.",
+   "sil": 1.0,
+   "els": [
+    {
+     "t": "gap",
+     "h": 120
+    },
+    {
+     "t": "big",
+     "text": "34",
+     "op": "x 12",
+     "size": 250
+    },
+    {
+     "t": "result",
+     "parts": [
+      [
+       "= ?",
+       "pink"
+      ]
+     ],
+     "size": 220
+    }
+   ]
+  }
+ ]
+}

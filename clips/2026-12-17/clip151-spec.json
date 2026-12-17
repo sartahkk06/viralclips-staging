@@ -1,0 +1,267 @@
+{
+ "lang": "en",
+ "brand": "MATH TRICKS",
+ "theme": "ember",
+ "scenes": [
+  {
+   "tag": "6-DIGIT TRICK",
+   "vo": "Three divided by seven? Zero point four two eight five seven one. In two seconds, with one magic number.",
+   "els": [
+    {
+     "t": "big",
+     "text": "3",
+     "op": "/ 7",
+     "size": 230
+    },
+    {
+     "t": "result",
+     "parts": [
+      [
+       "0.428571",
+       "yellow"
+      ]
+     ],
+     "size": 150
+    },
+    {
+     "t": "cross",
+     "text": "Calculator"
+    }
+   ]
+  },
+  {
+   "tag": "THE MAGIC NUMBER",
+   "vo": "Learn just this. One divided by seven is zero point one four two eight five seven, and it repeats forever.",
+   "els": [
+    {
+     "t": "line",
+     "parts": [
+      [
+       "1 / 7 = ",
+       "white"
+      ],
+      [
+       "0.",
+       "grey"
+      ],
+      [
+       "142857",
+       "yellow"
+      ]
+     ],
+     "size": 100
+    },
+    {
+     "t": "chip",
+     "text": "142857 REPEATS FOREVER",
+     "color": "yellow"
+    }
+   ]
+  },
+  {
+   "tag": "THE IDEA",
+   "vo": "Every seventh uses the same six digits, in the same circle. Only the starting digit changes. Put the digits in order: one, two, four, five, seven, eight.",
+   "els": [
+    {
+     "t": "line",
+     "parts": [
+      [
+       "1  4  2  8  5  7",
+       "yellow"
+      ]
+     ],
+     "size": 100
+    },
+    {
+     "t": "gap",
+     "h": 20
+    },
+    {
+     "t": "chip",
+     "text": "IN ORDER: 1 2 4 5 7 8",
+     "color": "cyan"
+    },
+    {
+     "t": "chip",
+     "text": "N/7 STARTS WITH THE N-TH ONE",
+     "color": "pink"
+    }
+   ]
+  },
+  {
+   "tag": "EXAMPLE 1 - SLOW",
+   "vo": "Three sevenths. The third smallest digit is four. Start at four and go round the circle. Four two eight five seven one.",
+   "els": [
+    {
+     "t": "big",
+     "text": "3",
+     "op": "/ 7",
+     "size": 200
+    },
+    {
+     "t": "line",
+     "parts": [
+      [
+       "1  2  ",
+       "grey"
+      ],
+      [
+       "4",
+       "pink"
+      ],
+      [
+       "  5  7  8",
+       "grey"
+      ]
+     ],
+     "size": 90
+    },
+    {
+     "t": "result",
+     "parts": [
+      [
+       "0.",
+       "grey"
+      ],
+      [
+       "4",
+       "pink"
+      ],
+      [
+       "28571",
+       "yellow"
+      ]
+     ],
+     "size": 150
+    }
+   ]
+  },
+  {
+   "tag": "EXAMPLE 2 - FASTER",
+   "vo": "Faster. Five sevenths. Fifth digit is seven. Seven one four two eight five.",
+   "els": [
+    {
+     "t": "big",
+     "text": "5",
+     "op": "/ 7",
+     "size": 200
+    },
+    {
+     "t": "line",
+     "parts": [
+      [
+       "1  2  4  5  ",
+       "grey"
+      ],
+      [
+       "7",
+       "pink"
+      ],
+      [
+       "  8",
+       "grey"
+      ]
+     ],
+     "size": 90
+    },
+    {
+     "t": "result",
+     "parts": [
+      [
+       "0.",
+       "grey"
+      ],
+      [
+       "7",
+       "pink"
+      ],
+      [
+       "14285",
+       "yellow"
+      ]
+     ],
+     "size": 150
+    }
+   ]
+  },
+  {
+   "tag": "THE TWIST",
+   "vo": "Now the twist. Ten sevenths. That's one whole, plus three sevenths. So one point four two eight five seven one.",
+   "els": [
+    {
+     "t": "big",
+     "text": "10",
+     "op": "/ 7",
+     "size": 200
+    },
+    {
+     "t": "line",
+     "parts": [
+      [
+       "10/7 = ",
+       "white"
+      ],
+      [
+       "1",
+       "cyan"
+      ],
+      [
+       " + ",
+       "grey"
+      ],
+      [
+       "3/7",
+       "pink"
+      ]
+     ],
+     "size": 95
+    },
+    {
+     "t": "result",
+     "parts": [
+      [
+       "1",
+       "cyan"
+      ],
+      [
+       ".428571",
+       "yellow"
+      ]
+     ],
+     "size": 150
+    },
+    {
+     "t": "rule",
+     "text": "TAKE OUT THE WHOLE 7s FIRST"
+    }
+   ]
+  },
+  {
+   "tag": "YOUR TURN",
+   "vo": "Your turn. Six sevenths. Type all six digits in the comments, and follow for a new trick every day.",
+   "sil": 1.0,
+   "els": [
+    {
+     "t": "gap",
+     "h": 120
+    },
+    {
+     "t": "big",
+     "text": "6",
+     "op": "/ 7",
+     "size": 250
+    },
+    {
+     "t": "result",
+     "parts": [
+      [
+       "= 0.??????",
+       "pink"
+      ]
+     ],
+     "size": 140
+    }
+   ]
+  }
+ ]
+}

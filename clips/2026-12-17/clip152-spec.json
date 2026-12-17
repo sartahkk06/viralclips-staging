@@ -1,0 +1,117 @@
+{
+ "lang": "en",
+ "palette": "green",
+ "scenes": [
+  {
+   "hi": "Why does your voice sound so strange on a recording? It's not the phone. It's your skull.",
+   "cap": "Your voice sounds *weird* on a recording? It's your *skull*.",
+   "head": "IS THAT MY VOICE?",
+   "v": {
+    "type": "chars",
+    "people": [
+     {
+      "role": "woman",
+      "shirt": "teal",
+      "label": "PRIYA",
+      "face": "o",
+      "wave": false,
+      "say": "IS THAT ME?!"
+     }
+    ]
+   }
+  },
+  {
+   "hi": "When someone else talks, their voice reaches you one way. Through the air, into your ear canal, to your eardrum, and on to the inner ear.",
+   "cap": "Other voices: through the *air* -> *ear* *canal* -> *eardrum* -> inner ear.",
+   "head": "PATH 1: AIR",
+   "v": {
+    "type": "list",
+    "items": [
+     "AIR",
+     "EAR CANAL + EARDRUM",
+     "INNER EAR"
+    ],
+    "icons": [
+     "water",
+     "check",
+     "brain"
+    ]
+   }
+  },
+  {
+   "hi": "But when you talk, your own voice also travels a second way. It vibrates through the bones and tissues of your head, straight to the inner ear.",
+   "cap": "Your own voice also goes through your *head* *bones*, straight to the inner ear.",
+   "head": "PATH 2: BONE",
+   "v": {
+    "type": "icon",
+    "name": "brain",
+    "text": "VIBRATIONS THROUGH YOUR HEAD"
+   }
+  },
+  {
+   "hi": "Your head boosts the deeper, low sounds on that bone path. So the voice you hear while speaking is a mix, and it sounds deeper and richer.",
+   "cap": "The bone path boosts *low* *sounds*. So you hear a *deeper*, *richer* voice.",
+   "head": "YOU HEAR: AIR + BONE",
+   "v": {
+    "type": "list",
+    "items": [
+     "IN YOUR HEAD: AIR + BONE",
+     "BONE PATH BOOSTS LOW SOUNDS",
+     "SO YOU HEAR: DEEPER, RICHER"
+    ],
+    "icons": [
+     "water",
+     "brain",
+     "star"
+    ]
+   }
+  },
+  {
+   "hi": "A recording catches only the air part. The bone part is gone. So it can sound thinner and higher than the voice you know.",
+   "cap": "A recording has only the *air* part. It sounds *thinner* and *higher*.",
+   "head": "RECORDING = AIR ONLY",
+   "v": {
+    "type": "icon",
+    "name": "phone",
+    "text": "NO BONE PART"
+   }
+  },
+  {
+   "hi": "Here's the twist. Other people hear you through the air too. So you may actually sound more like the recording to everyone else.",
+   "cap": "Others hear you through the *air* too. You may sound *more* *like* *the* *recording*.",
+   "head": "THE TWIST",
+   "v": {
+    "type": "chars",
+    "people": [
+     {
+      "role": "woman",
+      "shirt": "teal",
+      "label": "PRIYA",
+      "face": "sad",
+      "wave": false,
+      "say": "SO THAT'S ME?"
+     },
+     {
+      "role": "man",
+      "shirt": "orange",
+      "label": "FRIEND",
+      "face": "smile",
+      "wave": false,
+      "say": "YOU SOUND GREAT!"
+     }
+    ]
+   }
+  },
+  {
+   "hi": "Do you like your recorded voice? Yes or no, tell me in the comments, and follow for more why questions.",
+   "cap": "Do you *like* your recorded voice? *Yes* or *no*?",
+   "v": {
+    "type": "host",
+    "face": "laugh",
+    "wave": true,
+    "shirt": "green",
+    "say": "YES OR NO?"
+   }
+  }
+ ]
+}

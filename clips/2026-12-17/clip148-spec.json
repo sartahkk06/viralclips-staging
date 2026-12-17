@@ -1,0 +1,119 @@
+{
+ "lang": "en",
+ "palette": "purple",
+ "scenes": [
+  {
+   "hi": "December thirty first. Rohan checks last year's resolution list.",
+   "cap": "Dec *31*. Rohan checks his *2026* *resolutions*!",
+   "head": "DEC 31",
+   "sub": "RESOLUTION CHECK",
+   "v": {
+    "type": "chars",
+    "people": [
+     {
+      "role": "man",
+      "shirt": "blue",
+      "label": "ROHAN",
+      "face": "laugh",
+      "wave": true,
+      "say": "LET'S CHECK!"
+     },
+     {
+      "role": "man",
+      "shirt": "orange",
+      "label": "AMIT",
+      "face": "o",
+      "wave": false,
+      "say": "THIS SHOULD BE FUN"
+     }
+    ]
+   }
+  },
+  {
+   "hi": "One. Read twelve books. Done! Really? Yes. I read twelve book covers.",
+   "cap": "*1.* Read *12* *books*. Done! I read *12* book *covers*.",
+   "head": "1. READ 12 BOOKS",
+   "v": {
+    "type": "icon",
+    "name": "book",
+    "text": "12 BOOK COVERS. DONE!"
+   }
+  },
+  {
+   "hi": "Two. Wake up at six every day. Done! Then slept again at six oh five.",
+   "cap": "*2.* Wake up at *6*. Done! Slept again at *6:05*.",
+   "head": "2. WAKE UP AT 6",
+   "v": {
+    "type": "icon",
+    "name": "clock",
+    "time": "6:05",
+    "text": "BACK TO SLEEP"
+   }
+  },
+  {
+   "hi": "Three. Save money. Done! I saved two hundred discount coupons.",
+   "cap": "*3.* Save money. Done! I saved *200* *coupons*.",
+   "head": "3. SAVE MONEY",
+   "v": {
+    "type": "icon",
+    "name": "coin",
+    "text": "200 COUPONS SAVED"
+   }
+  },
+  {
+   "hi": "Four. Go to the gym. I went three times. To pay the fee, to ask about the fee, and to ask for a refund.",
+   "cap": "*4.* Gym. Went *3* times: *pay*, *ask*, *refund*.",
+   "head": "4. GO TO THE GYM",
+   "v": {
+    "type": "list",
+    "items": [
+     "VISIT 1: PAY THE FEE",
+     "VISIT 2: ASK ABOUT FEE",
+     "VISIT 3: ASK FOR REFUND"
+    ],
+    "icons": [
+     "money",
+     "question",
+     "cross"
+    ]
+   }
+  },
+  {
+   "hi": "So what's the plan for 2027? Copy paste the same list. It saves time. And time management was resolution number five.",
+   "cap": "*2027*? *Copy* *paste* the same list. Saves *time*!",
+   "head": "PLAN FOR 2027",
+   "v": {
+    "type": "chars",
+    "people": [
+     {
+      "role": "man",
+      "shirt": "orange",
+      "label": "AMIT",
+      "face": "laugh",
+      "wave": false,
+      "say": "AND 2027?"
+     },
+     {
+      "role": "man",
+      "shirt": "blue",
+      "label": "ROHAN",
+      "face": "laugh",
+      "wave": false,
+      "say": "COPY. PASTE. DONE."
+     }
+    ]
+   }
+  },
+  {
+   "hi": "Which resolution did you copy paste this year? Be honest in the comments, and follow for more.",
+   "cap": "Which one did *you* *copy* *paste*? *Comment!*",
+   "v": {
+    "type": "host",
+    "face": "laugh",
+    "wave": true,
+    "shirt": "purple",
+    "say": "BE HONEST!"
+   }
+  }
+ ]
+}

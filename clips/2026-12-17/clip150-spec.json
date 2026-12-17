@@ -1,0 +1,108 @@
+{
+ "lang": "en",
+ "palette": "blue",
+ "scenes": [
+  {
+   "hi": "One. One one. Two one. One two one one. One one one two two one. What comes next?",
+   "cap": "*1*, *11*, *21*, *1211*, *111221*... what's *next*?",
+   "head": "1, 11, 21, 1211",
+   "sub": "111221, ?",
+   "v": {
+    "type": "host",
+    "badge": "PUZZLE",
+    "wave": true,
+    "shirt": "blue"
+   }
+  },
+  {
+   "hi": "No maths needed. Here are your options.",
+   "cap": "*No* *maths* needed. Pick one!",
+   "head": "WHAT COMES NEXT?",
+   "v": {
+    "type": "options",
+    "items": [
+     "A) 111222",
+     "B) 312211",
+     "C) 1112221",
+     "D) 211122"
+    ],
+    "answer": 1,
+    "reveal": false
+   }
+  },
+  {
+   "hi": "Five seconds. Go!",
+   "cap": "*5* *seconds*. Go!",
+   "sil": 4,
+   "v": {
+    "type": "timer",
+    "secs": 5
+   }
+  },
+  {
+   "hi": "The answer is B. Three one two two one one.",
+   "cap": "Answer: *B*, *312211*.",
+   "head": "ANSWER",
+   "v": {
+    "type": "options",
+    "items": [
+     "A) 111222",
+     "B) 312211",
+     "C) 1112221",
+     "D) 211122"
+    ],
+    "answer": 1,
+    "reveal": true
+   }
+  },
+  {
+   "hi": "The trick is, read each number out loud. One is one one. That gives one one. Then one one is two ones. That gives two one.",
+   "cap": "*Say* it out loud: *1* = one *1* -> *11*. *11* = two *1s* -> *21*.",
+   "head": "SAY WHAT YOU SEE",
+   "v": {
+    "type": "list",
+    "items": [
+     "1 = ONE 1  ->  11",
+     "11 = TWO 1s  ->  21",
+     "21 = ONE 2, ONE 1  ->  1211"
+    ],
+    "icons": [
+     "check",
+     "check",
+     "check"
+    ]
+   }
+  },
+  {
+   "hi": "Now the last one. One one one two two one is three ones, two twos, one one. Three one, two two, one one.",
+   "cap": "*111221* = three *1s*, two *2s*, one *1* -> *312211*.",
+   "head": "111221",
+   "sub": "3 ONES, 2 TWOS, 1 ONE",
+   "v": {
+    "type": "list",
+    "items": [
+     "THREE 1s  ->  31",
+     "TWO 2s  ->  22",
+     "ONE 1  ->  11"
+    ],
+    "icons": [
+     "star",
+     "star",
+     "check"
+    ]
+   }
+  },
+  {
+   "hi": "Your turn, a quick one. How many months have twenty eight days? Comment your answer, and follow for a new puzzle every day.",
+   "cap": "How many months have *28* *days*? *Comment!*",
+   "head": "YOUR TURN",
+   "v": {
+    "type": "host",
+    "face": "smile",
+    "wave": true,
+    "shirt": "blue",
+    "say": "HOW MANY MONTHS?"
+   }
+  }
+ ]
+}
