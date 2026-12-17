@@ -18,7 +18,8 @@
   ],
   "idea": "Joke: Dec 31 Rohan checks 2026 resolutions: read 12 books -> 12 book covers; wake at 6 -> back to sleep 6:05; save money -> 200 coupons; gym -> 3 visits (pay fee, ask about fee, ask refund); 2027 plan: copy-paste the list, saves time (time management was #5)",
   "sources": null,
-  "duration": 45.8
+  "duration": 45.8,
+  "yt_id": "DKwd1legtH4"
  },
  "clip149": {
   "type": "trick",
@@ -27,7 +28,7 @@
   "renderer": "trick_anim.py",
   "file": "clip149-en-trick-cross-multiply.mp4",
   "title": "23 × 41 in 3 seconds: the cross-multiply trick #Shorts",
-  "description": "23 × 41 = 943, no calculator.\nThree boxes for any 2-digit × 2-digit:\nLEFT = tens × tens | MIDDLE = cross and add | RIGHT = units × units\n21 × 13: 2×1 = 2 | 2×3 + 1×1 = 7 | 1×3 = 3 -> 273\n32 × 21: 6 | 3 + 4 = 7 | 2 -> 672\nThe twist: 23 × 41 -> 8 | 2 + 12 = 14 | 3. Only one digit per box: keep 4, carry 1 to the left -> 943.\nYour turn: 34 × 12. Comment your answer!\n\nEvery number in this video was checked by calculation.\n\nAnimation: original. Voiceover: AI-generated.\nFont: Poppins (OFL). No music.\n\n#mathtricks #mentalmath #multiplication #maths #quickmaths #Shorts",
+  "description": "23 × 41 = 943, no calculator.\nThree boxes for any 2-digit × 2-digit:\nLEFT = tens × tens | MIDDLE = cross and add | RIGHT = units × units\n21 × 13: 2×1 = 2 | 2×3 + 1×1 = 7 | 1×3 = 3 → 273\n32 × 21: 6 | 3 + 4 = 7 | 2 → 672\nThe twist: 23 × 41 → 8 | 2 + 12 = 14 | 3. Only one digit per box: keep 4, carry 1 to the left → 943.\nYour turn: 34 × 12. Comment your answer!\n\nEvery number in this video was checked by calculation.\n\nAnimation: original. Voiceover: AI-generated.\nFont: Poppins (OFL). No music.\n\n#mathtricks #mentalmath #multiplication #maths #quickmaths #Shorts",
   "tags": [
    "math tricks",
    "multiplication trick",
@@ -39,7 +40,8 @@
   ],
   "idea": "Trick: 2-digit x 2-digit cross method (left tens x tens | cross add | units x units): 21x13 = 2|7|3 = 273; 32x21 = 6|7|2 = 672; twist 23x41 = 8|14|3 -> carry -> 943; your turn 34x12 (408)",
   "sources": null,
-  "duration": 57.1
+  "duration": 57.1,
+  "yt_id": "W0MXmd937WI"
  },
  "clip150": {
   "type": "puzzle",
@@ -48,7 +50,7 @@
   "renderer": "hindi_anim.py",
   "file": "clip150-en-puzzle-look-and-say.mp4",
   "title": "1, 11, 21, 1211, 111221... what comes next? No maths needed #Shorts",
-  "description": "1, 11, 21, 1211, 111221... what comes next?\nA) 111222  B) 312211  C) 1112221  D) 211122\nAnswer: B) 312211. Read each number out loud: 1 = one 1 -> 11. 11 = two 1s -> 21. 21 = one 2, one 1 -> 1211. 111221 = three 1s, two 2s, one 1 -> 312211.\nYour turn: how many months have 28 days? Comment!\n\nClassic 'look-and-say' sequence, our own wording and animation.\n\nAnimation: original. Voiceover: AI-generated.\nFont: Poppins (OFL). No music.\n\n#puzzle #riddle #brainteaser #iqtest #logic #Shorts",
+  "description": "1, 11, 21, 1211, 111221... what comes next?\nA) 111222  B) 312211  C) 1112221  D) 211122\nAnswer: B) 312211. Read each number out loud: 1 = one 1 → 11. 11 = two 1s → 21. 21 = one 2, one 1 → 1211. 111221 = three 1s, two 2s, one 1 → 312211.\nYour turn: how many months have 28 days? Comment!\n\nClassic 'look-and-say' sequence, our own wording and animation.\n\nAnimation: original. Voiceover: AI-generated.\nFont: Poppins (OFL). No music.\n\n#puzzle #riddle #brainteaser #iqtest #logic #Shorts",
   "tags": [
    "puzzle",
    "riddle",
@@ -60,7 +62,8 @@
   ],
   "idea": "Puzzle: look-and-say 1, 11, 21, 1211, 111221 -> 312211 (say what you see); your turn: how many months have 28 days (12)",
   "sources": null,
-  "duration": 44.9
+  "duration": 44.9,
+  "yt_id": "IYaNEStLNgo"
  },
  "clip151": {
   "type": "trick",
@@ -69,7 +72,7 @@
   "renderer": "trick_anim.py",
   "file": "clip151-en-trick-sevenths.mp4",
   "title": "3 ÷ 7 to 6 decimals in 2 seconds: one magic number #Shorts",
-  "description": "3/7 = 0.428571... without dividing.\nLearn one number: 1/7 = 0.142857 142857... (repeats forever).\nEvery seventh uses the same 6 digits in the same circle (1 4 2 8 5 7). Only the start changes.\nPut the digits in order: 1, 2, 4, 5, 7, 8. n/7 starts at the n-th one.\n3/7 -> 3rd digit is 4 -> 0.428571\n5/7 -> 5th digit is 7 -> 0.714285\nThe twist: 10/7 = 1 + 3/7 = 1.428571\nYour turn: 6/7. Comment all six digits!\n\nEvery number in this video was checked by calculation.\n\nAnimation: original. Voiceover: AI-generated.\nFont: Poppins (OFL). No music.\n\n#mathtricks #mentalmath #division #fractions #maths #Shorts",
+  "description": "3/7 = 0.428571... without dividing.\nLearn one number: 1/7 = 0.142857 142857... (repeats forever).\nEvery seventh uses the same 6 digits in the same circle (1 4 2 8 5 7). Only the start changes.\nPut the digits in order: 1, 2, 4, 5, 7, 8. n/7 starts at the n-th one.\n3/7 → 3rd digit is 4 → 0.428571\n5/7 → 5th digit is 7 → 0.714285\nThe twist: 10/7 = 1 + 3/7 = 1.428571\nYour turn: 6/7. Comment all six digits!\n\nEvery number in this video was checked by calculation.\n\nAnimation: original. Voiceover: AI-generated.\nFont: Poppins (OFL). No music.\n\n#mathtricks #mentalmath #division #fractions #maths #Shorts",
   "tags": [
    "math tricks",
    "divide by 7",
@@ -81,7 +84,8 @@
   ],
   "idea": "Trick: sevenths cycle 142857; n/7 starts at n-th smallest digit (1,2,4,5,7,8): 3/7 = 0.428571; 5/7 = 0.714285; twist 10/7 = 1 + 3/7 = 1.428571; your turn 6/7 (0.857142)",
   "sources": null,
-  "duration": 55.6
+  "duration": 55.6,
+  "yt_id": "4Herhan5bJ8"
  },
  "clip152": {
   "type": "informative",
@@ -105,6 +109,7 @@
    "Scientific American, 'Why does my voice sound different?' (Timothy E. Hullar, MD, Washington University School of Medicine): https://www.scientificamerican.com/article/why-does-my-voice-sound-different/",
    "The Conversation, 'Why do we hate the sound of our own voices?' (Neel Bhatt, UW Medicine, 17 May 2021, updated 28 Jul 2025): https://theconversation.com/why-do-we-hate-the-sound-of-our-own-voices-158376"
   ],
-  "duration": 50.7
+  "duration": 50.7,
+  "yt_id": "k9gXVVLiJrY"
  }
 }
